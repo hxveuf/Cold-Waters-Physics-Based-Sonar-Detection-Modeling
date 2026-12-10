@@ -1,0 +1,83 @@
+<svg width="100%" viewBox="0 0 680 455" role="img" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+<title>L12 listener-side band-correction chain diagram</title>
+<desc>Band labels VL/L/M/H feed three chains: A1 towed VL +6 dB and A3 M/H precision +4 dB into the passive SNR anchor, A2 active −6 dB into the SonarCheck player active SNR, and B readout lift +6 dB into the sonar panel T row. Green = gain, red = penalty.</desc>
+<defs>
+<style>
+:root{--fg:#1f2328;--mut:#57606a;--grid:#d0d7de;--blue:#0969da;--red:#cf222e;--green:#1a7f37;--gray:#8c959f}
+@media(prefers-color-scheme:dark){:root{--fg:#e6edf3;--mut:#9198a1;--grid:#3d444d;--blue:#4493f8;--red:#f85149;--green:#3fb950;--gray:#6e7681}}
+.box{fill:none;stroke:var(--grid,#d0d7de);stroke-width:1}
+.blue{fill:var(--blue,#0969da);fill-opacity:0.10;stroke:var(--blue,#0969da);stroke-width:1}
+.gain{fill:var(--green,#1a7f37);fill-opacity:0.16;stroke:var(--green,#1a7f37);stroke-width:1.5}
+.loss{fill:var(--red,#cf222e);fill-opacity:0.16;stroke:var(--red,#cf222e);stroke-width:1.5}
+.ttl{font-size:13px;font-weight:600;fill:var(--fg,#1f2328)}
+.val{font-size:12px;font-weight:600;fill:var(--fg,#1f2328)}
+.lb{font-size:11px;fill:var(--mut,#57606a)}
+.sm{font-size:10px;fill:var(--mut,#57606a)}
+.flow{stroke:var(--mut,#57606a);stroke-width:1.3;fill:none}
+</style>
+<marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0 0 L7 3 L0 6 Z" fill="var(--mut,#57606a)"/>
+</marker>
+</defs>
+
+<text class="ttl" x="40" y="24" textLength="614" lengthAdjust="spacingAndGlyphs">L12: band labels feeding into the listener sonar chain (green = gain　red = penalty)</text>
+<rect class="box" x="40" y="34" width="600" height="44" rx="6"/>
+<text class="val" x="55" y="53">sonarFrequencies · reflection-read</text>
+<text class="sm" x="55" y="68">Case-insensitive · detection calculation only</text>
+<rect class="blue" x="270" y="43" width="50" height="26" rx="5"/>
+<text class="val" x="295" y="60" text-anchor="middle">VL</text>
+<rect class="blue" x="330" y="43" width="50" height="26" rx="5"/>
+<text class="val" x="355" y="60" text-anchor="middle">L</text>
+<rect class="blue" x="390" y="43" width="50" height="26" rx="5"/>
+<text class="val" x="415" y="60" text-anchor="middle">M</text>
+<rect class="blue" x="450" y="43" width="50" height="26" rx="5"/>
+<text class="val" x="475" y="60" text-anchor="middle">H</text>
+
+<path class="flow" d="M150 78 V100" marker-end="url(#arrow)"/>
+<rect class="box" x="40" y="102" width="230" height="62" rx="6"/>
+<text class="val" x="55" y="123">CheckSingleSonar</text>
+<text class="lb" x="55" y="141">Passive SNR anchor (after L9-B)</text>
+<text class="sm" x="55" y="157">Vessel listener: submarine / surface ship</text>
+<path class="flow" d="M270 122 H296" marker-end="url(#arrow)"/>
+<rect class="gain" x="298" y="106" width="168" height="30" rx="5"/>
+<text class="val" x="382" y="126" text-anchor="middle" fill="var(--green,#1a7f37)">A1 +6 dB towed VL</text>
+<path class="flow" d="M270 154 H296" marker-end="url(#arrow)"/>
+<rect class="gain" x="298" y="140" width="168" height="30" rx="5"/>
+<text class="val" x="382" y="160" text-anchor="middle" fill="var(--green,#1a7f37)">A3 +4 dB M/H precision</text>
+<path class="flow" d="M466 121 H486" marker-end="url(#arrow)"/>
+<path class="flow" d="M466 155 H486" marker-end="url(#arrow)"/>
+<rect class="box" x="488" y="112" width="152" height="52" rx="6"/>
+<text class="val" x="564" y="134" text-anchor="middle">Passive detection chain</text>
+<text class="lb" x="564" y="152" text-anchor="middle">Farther / surfaces sooner</text>
+<text class="sm" x="298" y="183">A1 uses towedSonarID + GetDeployed(), not passiveSonarID</text>
+
+<path class="flow" d="M355 78 V205" marker-end="url(#arrow)"/>
+<rect class="box" x="40" y="207" width="230" height="62" rx="6"/>
+<text class="val" x="55" y="228">Player M/H active sonar</text>
+<text class="lb" x="55" y="246">Band contains M or H and is enabled</text>
+<text class="sm" x="55" y="262">Ping at enemy ships goes through SonarCheck</text>
+<path class="flow" d="M270 238 H296" marker-end="url(#arrow)"/>
+<rect class="box" x="298" y="215" width="168" height="46" rx="6"/>
+<text class="val" x="382" y="234" text-anchor="middle">SonarCheck</text>
+<text class="lb" x="382" y="252" text-anchor="middle">Player active SNR (num8)</text>
+<path class="flow" d="M466 238 H486" marker-end="url(#arrow)"/>
+<rect class="loss" x="488" y="220" width="152" height="38" rx="5"/>
+<text class="val" x="564" y="244" text-anchor="middle" fill="var(--red,#cf222e)">A2 −6 dB range penalty</text>
+<text class="sm" x="564" y="275" text-anchor="middle" fill="var(--red,#cf222e)" textLength="206" lengthAdjust="spacingAndGlyphs">Shorter active M/H detection range</text>
+
+<path class="flow" d="M640 78 H658 V300 H150 V303" marker-end="url(#arrow)"/>
+<rect class="box" x="40" y="305" width="230" height="62" rx="6"/>
+<text class="val" x="55" y="326">Towed VL array + deployed</text>
+<text class="lb" x="55" y="344">Fitted and GetDeployed() is true</text>
+<path class="flow" d="M270 336 H296" marker-end="url(#arrow)"/>
+<rect class="box" x="298" y="313" width="168" height="46" rx="6"/>
+<text class="val" x="382" y="332" text-anchor="middle">Readout layer</text>
+<text class="lb" x="382" y="350" text-anchor="middle">playerSignatureData[2]</text>
+<path class="flow" d="M466 336 H486" marker-end="url(#arrow)"/>
+<rect class="gain" x="488" y="318" width="152" height="38" rx="5"/>
+<text class="val" x="564" y="342" text-anchor="middle" fill="var(--green,#1a7f37)">B T ≥ passive +6 dB</text>
+<text class="sm" x="564" y="374" text-anchor="middle" fill="var(--green,#1a7f37)">Panel VLF readout no longer 0</text>
+
+<line x1="40" y1="392" x2="640" y2="392" stroke="var(--grid,#d0d7de)"/>
+<text class="sm" x="40" y="412">With L13 on, A1/A2 fixed ±6 dB are automatically neutralised; A3 and B keep independent semantics</text>
+</svg>
