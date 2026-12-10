@@ -1,0 +1,45 @@
+<svg width="100%" viewBox="0 0 680 300" role="img" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+<title>L13-D Wenz band ambient-noise spectrum offset</title>
+<desc>Noise offset relative to band L: VL +1.2 dB, L 0, M -0.8 dB, H -1.6 dB. Low frequencies are noisier, high frequencies quieter; scaled by NoiseScale 0.2 and added into the passive sonar noise term.</desc>
+<defs>
+<style>
+:root{--fg:#1f2328;--mut:#57606a;--grid:#d0d7de;--coral:#cf222e;--blue:#0969da;--gray:#8c959f}
+@media(prefers-color-scheme:dark){:root{--fg:#e6edf3;--mut:#9198a1;--grid:#3d444d;--coral:#f85149;--blue:#4493f8;--gray:#6e7681}}
+.lg{font-size:12px;fill:var(--mut,#57606a)}
+.tk{font-size:11px;fill:var(--mut,#57606a)}
+.vl{font-size:13px;font-weight:600;fill:var(--fg,#1f2328)}
+.ax{font-size:13px;font-weight:600;fill:var(--fg,#1f2328)}
+.sb{font-size:11px;fill:var(--mut,#57606a)}
+</style>
+</defs>
+<rect x="70" y="13" width="12" height="12" fill="var(--coral,#cf222e)"/>
+<text class="lg" x="88" y="24">Higher noise (worse for passive)</text>
+<rect x="300" y="13" width="12" height="12" fill="var(--blue,#0969da)"/>
+<text class="lg" x="318" y="24">Lower noise (better for passive)</text>
+<line x1="70" y1="50" x2="650" y2="50" stroke="var(--grid,#d0d7de)" stroke-width="0.5"/>
+<line x1="70" y1="100" x2="650" y2="100" stroke="var(--grid,#d0d7de)" stroke-width="0.5"/>
+<line x1="70" y1="150" x2="650" y2="150" stroke="var(--grid,#d0d7de)" stroke-width="1"/>
+<line x1="70" y1="200" x2="650" y2="200" stroke="var(--grid,#d0d7de)" stroke-width="0.5"/>
+<line x1="70" y1="250" x2="650" y2="250" stroke="var(--grid,#d0d7de)" stroke-width="0.5"/>
+<text class="tk" x="62" y="54" text-anchor="end">+2</text>
+<text class="tk" x="62" y="104" text-anchor="end">+1</text>
+<text class="tk" x="62" y="154" text-anchor="end">0</text>
+<text class="tk" x="62" y="204" text-anchor="end">−1</text>
+<text class="tk" x="62" y="254" text-anchor="end">−2</text>
+<rect x="110" y="90" width="70" height="60" fill="var(--coral,#cf222e)"/>
+<line x1="270" y1="150" x2="340" y2="150" stroke="var(--gray,#8c959f)" stroke-width="3"/>
+<rect x="430" y="150" width="70" height="40" fill="var(--blue,#0969da)"/>
+<rect x="590" y="150" width="70" height="80" fill="var(--blue,#0969da)"/>
+<text class="vl" x="145" y="84" text-anchor="middle">+1.2</text>
+<text class="lg" x="305" y="143" text-anchor="middle">0 baseline</text>
+<text class="vl" x="465" y="205" text-anchor="middle">−0.8</text>
+<text class="vl" x="625" y="245" text-anchor="middle">−1.6</text>
+<text class="ax" x="145" y="276" text-anchor="middle">VL</text>
+<text class="ax" x="305" y="276" text-anchor="middle">L</text>
+<text class="ax" x="465" y="276" text-anchor="middle">M</text>
+<text class="ax" x="625" y="276" text-anchor="middle">H</text>
+<text class="sb" x="145" y="293" text-anchor="middle">50 Hz</text>
+<text class="sb" x="305" y="293" text-anchor="middle">1 kHz</text>
+<text class="sb" x="465" y="293" text-anchor="middle">5 kHz</text>
+<text class="sb" x="625" y="293" text-anchor="middle">25 kHz</text>
+</svg>
