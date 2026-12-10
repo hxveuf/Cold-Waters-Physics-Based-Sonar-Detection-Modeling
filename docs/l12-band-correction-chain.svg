@@ -1,0 +1,83 @@
+<svg width="100%" viewBox="0 0 680 455" role="img" xmlns="http://www.w3.org/2000/svg" font-family="Microsoft YaHei, 'PingFang SC', 'Hiragino Sans GB', sans-serif">
+<title>L12 监听方频段修正链路原理图</title>
+<desc>频段标签 VL/L/M/H 接入三条链路：A1 拖曳 VL +6 dB 与 A3 M/H 精度 +4 dB 进被动信噪比锚点，A2 主动 −6 dB 进 SonarCheck 玩家主动信噪比，B 读数提升 +6 dB 进声呐面板 T 行。绿色=增益，红色=惩罚。</desc>
+<defs>
+<style>
+:root{--fg:#1f2328;--mut:#57606a;--grid:#d0d7de;--blue:#0969da;--red:#cf222e;--green:#1a7f37;--gray:#8c959f}
+@media(prefers-color-scheme:dark){:root{--fg:#e6edf3;--mut:#9198a1;--grid:#3d444d;--blue:#4493f8;--red:#f85149;--green:#3fb950;--gray:#6e7681}}
+.box{fill:none;stroke:var(--grid,#d0d7de);stroke-width:1}
+.blue{fill:var(--blue,#0969da);fill-opacity:0.10;stroke:var(--blue,#0969da);stroke-width:1}
+.gain{fill:var(--green,#1a7f37);fill-opacity:0.16;stroke:var(--green,#1a7f37);stroke-width:1.5}
+.loss{fill:var(--red,#cf222e);fill-opacity:0.16;stroke:var(--red,#cf222e);stroke-width:1.5}
+.ttl{font-size:13px;font-weight:600;fill:var(--fg,#1f2328)}
+.val{font-size:12px;font-weight:600;fill:var(--fg,#1f2328)}
+.lb{font-size:11px;fill:var(--mut,#57606a)}
+.sm{font-size:10px;fill:var(--mut,#57606a)}
+.flow{stroke:var(--mut,#57606a);stroke-width:1.3;fill:none}
+</style>
+<marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0 0 L7 3 L0 6 Z" fill="var(--mut,#57606a)"/>
+</marker>
+</defs>
+
+<text class="ttl" x="40" y="24">L12：频段标签接入监听方声呐链（绿=增益　红=惩罚）</text>
+<rect class="box" x="40" y="34" width="600" height="44" rx="6"/>
+<text class="val" x="55" y="53">sonarFrequencies · 反射读取</text>
+<text class="sm" x="55" y="68">大小写不敏感 · 仅用于探测计算</text>
+<rect class="blue" x="270" y="43" width="50" height="26" rx="5"/>
+<text class="val" x="295" y="60" text-anchor="middle">VL</text>
+<rect class="blue" x="330" y="43" width="50" height="26" rx="5"/>
+<text class="val" x="355" y="60" text-anchor="middle">L</text>
+<rect class="blue" x="390" y="43" width="50" height="26" rx="5"/>
+<text class="val" x="415" y="60" text-anchor="middle">M</text>
+<rect class="blue" x="450" y="43" width="50" height="26" rx="5"/>
+<text class="val" x="475" y="60" text-anchor="middle">H</text>
+
+<path class="flow" d="M150 78 V100" marker-end="url(#arrow)"/>
+<rect class="box" x="40" y="102" width="230" height="62" rx="6"/>
+<text class="val" x="55" y="123">CheckSingleSonar</text>
+<text class="lb" x="55" y="141">被动 SNR 锚点（L9-B 后）</text>
+<text class="sm" x="55" y="157">Vessel 监听者：潜艇 / 水面舰</text>
+<path class="flow" d="M270 122 H296" marker-end="url(#arrow)"/>
+<rect class="gain" x="298" y="106" width="168" height="30" rx="5"/>
+<text class="val" x="382" y="126" text-anchor="middle" fill="var(--green,#1a7f37)">A1 +6 dB 拖曳 VL</text>
+<path class="flow" d="M270 154 H296" marker-end="url(#arrow)"/>
+<rect class="gain" x="298" y="140" width="168" height="30" rx="5"/>
+<text class="val" x="382" y="160" text-anchor="middle" fill="var(--green,#1a7f37)">A3 +4 dB M/H 精度</text>
+<path class="flow" d="M466 121 H486" marker-end="url(#arrow)"/>
+<path class="flow" d="M466 155 H486" marker-end="url(#arrow)"/>
+<rect class="box" x="488" y="112" width="152" height="52" rx="6"/>
+<text class="val" x="564" y="134" text-anchor="middle">被动探测链</text>
+<text class="lb" x="564" y="152" text-anchor="middle">更远 / 浮现更快</text>
+<text class="sm" x="298" y="183">A1 取 towedSonarID + GetDeployed()，非 passiveSonarID</text>
+
+<path class="flow" d="M355 78 V205" marker-end="url(#arrow)"/>
+<rect class="box" x="40" y="207" width="230" height="62" rx="6"/>
+<text class="val" x="55" y="228">玩家 M/H 主动声呐</text>
+<text class="lb" x="55" y="246">频段含 M 或 H 且开启</text>
+<text class="sm" x="55" y="262">ping 敌舰走 SonarCheck</text>
+<path class="flow" d="M270 238 H296" marker-end="url(#arrow)"/>
+<rect class="box" x="298" y="215" width="168" height="46" rx="6"/>
+<text class="val" x="382" y="234" text-anchor="middle">SonarCheck</text>
+<text class="lb" x="382" y="252" text-anchor="middle">玩家主动 SNR (num8)</text>
+<path class="flow" d="M466 238 H486" marker-end="url(#arrow)"/>
+<rect class="loss" x="488" y="220" width="152" height="38" rx="5"/>
+<text class="val" x="564" y="244" text-anchor="middle" fill="var(--red,#cf222e)">A2 −6 dB 距离惩罚</text>
+<text class="sm" x="564" y="275" text-anchor="middle" fill="var(--red,#cf222e)">主动 M/H 探测距离更短</text>
+
+<path class="flow" d="M640 78 H658 V300 H150 V303" marker-end="url(#arrow)"/>
+<rect class="box" x="40" y="305" width="230" height="62" rx="6"/>
+<text class="val" x="55" y="326">拖曳 VL 阵 + 部署</text>
+<text class="lb" x="55" y="344">装备且 GetDeployed() 为真</text>
+<path class="flow" d="M270 336 H296" marker-end="url(#arrow)"/>
+<rect class="box" x="298" y="313" width="168" height="46" rx="6"/>
+<text class="val" x="382" y="332" text-anchor="middle">读数层</text>
+<text class="lb" x="382" y="350" text-anchor="middle">playerSignatureData[2]</text>
+<path class="flow" d="M466 336 H486" marker-end="url(#arrow)"/>
+<rect class="gain" x="488" y="318" width="152" height="38" rx="5"/>
+<text class="val" x="564" y="342" text-anchor="middle" fill="var(--green,#1a7f37)">B T ≥ 被动 +6 dB</text>
+<text class="sm" x="564" y="374" text-anchor="middle" fill="var(--green,#1a7f37)">面板 VLF 读数不再为 0</text>
+
+<line x1="40" y1="392" x2="640" y2="392" stroke="var(--grid,#d0d7de)"/>
+<text class="sm" x="40" y="412">L13 开启时 A1/A2 固定 ±6 dB 自动中和；A3 与 B 保持独立语义</text>
+</svg>
