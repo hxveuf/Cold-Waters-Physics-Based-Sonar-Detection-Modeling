@@ -1,0 +1,73 @@
+<svg width="100%" viewBox="0 0 680 510" role="img" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+<title>L13 combat simulation: range-dependent propagation — low frequency reaches far, high frequency short</title>
+<desc>Top: tactical situation — each band effective absorption sets the propagation envelope. Bottom: transmission loss TL accumulates with range for the four bands and the vanilla baseline; small difference near, divergence far. α_eff with default Scale=0.2. Model projection, not measured data.</desc>
+<defs><style>
+:root{--fg:#1f2328;--mut:#57606a;--grid:#d0d7de;--blue:#0969da;--red:#cf222e;--green:#1a7f37;--gray:#8c959f;--amber:#bf8700;--purple:#8250df}
+@media(prefers-color-scheme:dark){:root{--fg:#e6edf3;--mut:#9198a1;--grid:#3d444d;--blue:#4493f8;--red:#f85149;--green:#3fb950;--gray:#6e7681;--amber:#d29922;--purple:#bc8cff}}
+.panel{fill:none;stroke:var(--grid,#d0d7de);stroke-width:1}
+.ttl{font-size:14px;font-weight:600;fill:var(--fg,#1f2328)}
+.sub{font-size:10px;fill:var(--mut,#57606a)}
+.lb{font-size:11px;fill:var(--mut,#57606a)}
+.sm{font-size:10px;fill:var(--mut,#57606a)}
+.val{font-size:11px;font-weight:600;fill:var(--fg,#1f2328)}
+.axis{stroke:var(--grid,#d0d7de);stroke-width:1}
+.grid{stroke:var(--grid,#d0d7de);stroke-width:0.5;opacity:0.6}
+.cblue{stroke:var(--blue,#0969da)}.cred{stroke:var(--red,#cf222e)}
+.cgreen{stroke:var(--green,#1a7f37)}.cambr{stroke:var(--amber,#bf8700)}
+.cgray{stroke:var(--gray,#8c959f)}.cpurple{stroke:var(--purple,#8250df)}
+</style></defs>
+<text class="ttl" x="40.0" y="24.0" textLength="614" lengthAdjust="spacingAndGlyphs">L13 combat simulation · range-dependent propagation: small difference near, divergence far</text>
+<rect class="panel" x="40.0" y="36.0" width="600.0" height="132.0" fill="none" />
+<text class="val" x="50.0" y="52.0" textLength="604" lengthAdjust="spacingAndGlyphs">Tactical situation (top view; concentric arcs are per-band effective propagation envelopes)</text>
+<ellipse cx="105.0" cy="100.0" rx="20.4" ry="6.0" fill="var(--gray,#8c959f)" opacity="0.55"/>
+<rect x="102.5" y="87.2" width="6.0" height="7.6" fill="var(--gray,#8c959f)" opacity="0.75"/>
+<line class="axis" x1="84.60" y1="100.00" x2="76.95" y2="92.35" />
+<line class="axis" x1="84.60" y1="100.00" x2="76.95" y2="107.65" />
+<text class="sm" x="105.0" y="132.0" text-anchor="middle">Listener</text>
+<path d="M 405.0 100.0 A 300.0 300.0 0 0 1 405.0 100.0" fill="none" stroke="var(--blue,#0969da)" stroke-width="2" opacity="0.8"/>
+<text class="sm" x="399.0" y="122.0" text-anchor="end" fill="var(--blue,#0969da)">0.64 VL</text>
+<path d="M 360.0 100.0 A 255.0 255.0 0 0 1 360.0 100.0" fill="none" stroke="var(--green,#1a7f37)" stroke-width="2" opacity="0.8"/>
+<text class="sm" x="354.0" y="122.0" text-anchor="end" fill="var(--green,#1a7f37)">0.65 L</text>
+<path d="M 305.0 100.0 A 200.0 200.0 0 0 1 305.0 100.0" fill="none" stroke="var(--amber,#bf8700)" stroke-width="2" opacity="0.8"/>
+<text class="sm" x="299.0" y="122.0" text-anchor="end" fill="var(--amber,#bf8700)">0.72 M</text>
+<path d="M 225.0 100.0 A 120.0 120.0 0 0 1 225.0 100.0" fill="none" stroke="var(--red,#cf222e)" stroke-width="2" opacity="0.8"/>
+<text class="sm" x="219.0" y="122.0" text-anchor="end" fill="var(--red,#cf222e)">1.34 H</text>
+<rect class="panel" x="40.0" y="182.0" width="600.0" height="310.0" fill="none" />
+<text class="val" x="50.0" y="198.0">Projection: range → transmission loss TL (lower travels farther)</text>
+<line class="axis" x1="78.00" y1="410.00" x2="618.00" y2="410.00" />
+<line class="axis" x1="78.00" y1="214.00" x2="78.00" y2="410.00" />
+<line class="grid" x1="78.00" y1="410.00" x2="618.00" y2="410.00" />
+<text class="sm" x="72.0" y="414.0" text-anchor="end">90</text>
+<line class="grid" x1="78.00" y1="361.00" x2="618.00" y2="361.00" />
+<text class="sm" x="72.0" y="365.0" text-anchor="end">105</text>
+<line class="grid" x1="78.00" y1="312.00" x2="618.00" y2="312.00" />
+<text class="sm" x="72.0" y="316.0" text-anchor="end">120</text>
+<line class="grid" x1="78.00" y1="263.00" x2="618.00" y2="263.00" />
+<text class="sm" x="72.0" y="267.0" text-anchor="end">135</text>
+<line class="grid" x1="78.00" y1="214.00" x2="618.00" y2="214.00" />
+<text class="sm" x="72.0" y="218.0" text-anchor="end">150</text>
+<text class="sm" x="78.0" y="426.0" text-anchor="middle">0</text>
+<text class="sm" x="213.0" y="426.0" text-anchor="middle">10</text>
+<text class="sm" x="348.0" y="426.0" text-anchor="middle">20</text>
+<text class="sm" x="483.0" y="426.0" text-anchor="middle">30</text>
+<text class="sm" x="618.0" y="426.0" text-anchor="middle">40</text>
+<text class="sm" x="348.0" y="442.0" text-anchor="middle">Range (km)</text>
+<text class="sm" x="44.0" y="208.0">TL (dB)</text>
+<polyline points="234.21,408.29 240.94,405.79 247.68,403.33 254.41,400.93 261.14,398.56 267.88,396.23 274.61,393.94 281.34,391.68 288.08,389.45 294.81,387.25 301.54,385.08 308.28,382.94 315.01,380.82 321.74,378.72 328.48,376.64 335.21,374.59 341.94,372.55 348.68,370.53 355.41,368.53 362.14,366.55 368.87,364.58 375.61,362.63 382.34,360.69 389.07,358.76 395.81,356.85 402.54,354.95 409.27,353.07 416.01,351.19 422.74,349.33 429.47,347.48 436.21,345.64 442.94,343.81 449.67,341.98 456.40,340.17 463.14,338.37 469.87,336.57 476.60,334.78 483.34,333.01 490.07,331.23 496.80,329.47 503.54,327.72 510.27,325.97 517.00,324.22 523.74,322.49 530.47,320.76 537.20,319.04 543.94,317.32 550.67,315.61 557.40,313.91 564.13,312.21 570.87,310.51 577.60,308.83 584.33,307.14 591.07,305.46 597.80,303.79 604.53,302.12 611.27,300.46 618.00,298.80" fill="none" stroke="var(--gray,#8c959f)" stroke-width="1.8" stroke-dasharray="6 4"/>
+<polyline points="247.68,409.90 254.41,407.76 261.14,405.65 267.88,403.58 274.61,401.55 281.34,399.55 288.08,397.59 294.81,395.65 301.54,393.74 308.28,391.85 315.01,389.99 321.74,388.16 328.48,386.34 335.21,384.54 341.94,382.77 348.68,381.01 355.41,379.27 362.14,377.55 368.87,375.84 375.61,374.15 382.34,372.47 389.07,370.81 395.81,369.16 402.54,367.52 409.27,365.89 416.01,364.28 422.74,362.68 429.47,361.09 436.21,359.51 442.94,357.93 449.67,356.37 456.40,354.82 463.14,353.28 469.87,351.74 476.60,350.22 483.34,348.70 490.07,347.19 496.80,345.69 503.54,344.19 510.27,342.70 517.00,341.22 523.74,339.75 530.47,338.28 537.20,336.82 543.94,335.36 550.67,333.91 557.40,332.47 564.13,331.03 570.87,329.60 577.60,328.17 584.33,326.75 591.07,325.33 597.80,323.92 604.53,322.51 611.27,321.10 618.00,319.71" fill="none" stroke="var(--blue,#0969da)" stroke-width="2.4"/>
+<polyline points="247.68,409.33 254.41,407.16 261.14,405.03 267.88,402.94 274.61,400.89 281.34,398.86 288.08,396.87 294.81,394.91 301.54,392.98 308.28,391.07 315.01,389.19 321.74,387.33 328.48,385.49 335.21,383.67 341.94,381.87 348.68,380.09 355.41,378.33 362.14,376.59 368.87,374.85 375.61,373.14 382.34,371.44 389.07,369.75 395.81,368.08 402.54,366.42 409.27,364.77 416.01,363.14 422.74,361.51 429.47,359.90 436.21,358.29 442.94,356.70 449.67,355.11 456.40,353.54 463.14,351.97 469.87,350.42 476.60,348.87 483.34,347.33 490.07,345.79 496.80,344.27 503.54,342.75 510.27,341.24 517.00,339.73 523.74,338.24 530.47,336.75 537.20,335.26 543.94,333.78 550.67,332.31 557.40,330.84 564.13,329.38 570.87,327.93 577.60,326.48 584.33,325.03 591.07,323.59 597.80,322.15 604.53,320.72 611.27,319.30 618.00,317.88" fill="none" stroke="var(--green,#1a7f37)" stroke-width="2.0"/>
+<polyline points="240.94,409.10 247.68,406.78 254.41,404.51 261.14,402.28 267.88,400.09 274.61,397.94 281.34,395.81 288.08,393.72 294.81,391.66 301.54,389.63 308.28,387.62 315.01,385.63 321.74,383.67 328.48,381.73 335.21,379.81 341.94,377.91 348.68,376.03 355.41,374.17 362.14,372.32 368.87,370.49 375.61,368.68 382.34,366.87 389.07,365.09 395.81,363.31 402.54,361.55 409.27,359.80 416.01,358.06 422.74,356.34 429.47,354.62 436.21,352.92 442.94,351.22 449.67,349.54 456.40,347.86 463.14,346.19 469.87,344.54 476.60,342.89 483.34,341.24 490.07,339.61 496.80,337.98 503.54,336.37 510.27,334.75 517.00,333.15 523.74,331.55 530.47,329.96 537.20,328.37 543.94,326.79 550.67,325.22 557.40,323.65 564.13,322.09 570.87,320.53 577.60,318.98 584.33,317.43 591.07,315.89 597.80,314.36 604.53,312.82 611.27,311.30 618.00,309.77" fill="none" stroke="var(--amber,#bf8700)" stroke-width="2.0"/>
+<polyline points="193.81,409.46 200.55,405.68 207.28,401.98 214.01,398.35 220.75,394.80 227.48,391.31 234.21,387.87 240.94,384.49 247.68,381.16 254.41,377.87 261.14,374.63 267.88,371.42 274.61,368.25 281.34,365.11 288.08,362.00 294.81,358.92 301.54,355.87 308.28,352.85 315.01,349.85 321.74,346.87 328.48,343.91 335.21,340.98 341.94,338.06 348.68,335.16 355.41,332.28 362.14,329.42 368.87,326.57 375.61,323.74 382.34,320.92 389.07,318.12 395.81,315.33 402.54,312.55 409.27,309.78 416.01,307.03 422.74,304.29 429.47,301.55 436.21,298.83 442.94,296.12 449.67,293.42 456.40,290.73 463.14,288.04 469.87,285.37 476.60,282.70 483.34,280.04 490.07,277.39 496.80,274.75 503.54,272.11 510.27,269.48 517.00,266.86 523.74,264.25 530.47,261.64 537.20,259.04 543.94,256.44 550.67,253.85 557.40,251.26 564.13,248.69 570.87,246.11 577.60,243.54 584.33,240.98 591.07,238.42 597.80,235.87 604.53,233.32 611.27,230.78 618.00,228.24" fill="none" stroke="var(--red,#cf222e)" stroke-width="2.6"/>
+<line class="var(--gray,#8c959f)" x1="90.00" y1="226.00" x2="112.00" y2="226.00" />
+<text class="sm" x="118.0" y="229.0">Vanilla 0.8</text>
+<line class="var(--blue,#0969da)" x1="90.00" y1="239.00" x2="112.00" y2="239.00" />
+<text class="sm" x="118.0" y="242.0">VL 0.64</text>
+<line class="var(--green,#1a7f37)" x1="90.00" y1="252.00" x2="112.00" y2="252.00" />
+<text class="sm" x="118.0" y="255.0">L 0.65</text>
+<line class="var(--amber,#bf8700)" x1="90.00" y1="265.00" x2="112.00" y2="265.00" />
+<text class="sm" x="118.0" y="268.0">M 0.72</text>
+<line class="var(--red,#cf222e)" x1="90.00" y1="278.00" x2="112.00" y2="278.00" />
+<text class="sm" x="118.0" y="281.0">H 1.34</text>
+<text class="sub" x="618.0" y="452.0" text-anchor="end">TL=20·log10(R metres)+α_eff·R km; α_eff=0.8+0.2×(α_Thorp−0.8)</text>
+<text class="sub" x="618.0" y="474.0" text-anchor="end" textLength="592" lengthAdjust="spacingAndGlyphs">At 40km the H-vs-VL TL gap is about 28dB; Wenz ΔNL: VL+1.2 / M−0.8 / H−1.6 (opposite direction on the passive side)</text>
+</svg>
