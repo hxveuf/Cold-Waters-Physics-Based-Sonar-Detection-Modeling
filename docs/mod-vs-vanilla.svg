@@ -1,0 +1,58 @@
+<svg width="100%" viewBox="0 0 680 320" role="img" xmlns="http://www.w3.org/2000/svg" font-family="Microsoft YaHei, 'PingFang SC', 'Hiragino Sans GB', sans-serif">
+<title>本 mod 与原生声呐处理三段式对比</title>
+<desc>三列列表分别列出原生做法、本 mod 做法与优劣，透明背景无背景色块。</desc>
+<defs>
+<style>
+.h{font-size:14px;font-weight:600}
+.t{font-size:12px;font-weight:400}
+</style>
+</defs>
+<text class="h" x="40" y="44" fill="#3d444d">原生 / 原版</text>
+<text class="h" x="245" y="44" fill="#0969da">本 mod</text>
+<text class="h" x="450" y="44" fill="#3d444d">优劣</text>
+<line x1="40" y1="56" x2="640" y2="56" stroke="#d0d7de" stroke-width="0.5"/>
+<line x1="237" y1="70" x2="237" y2="292" stroke="#d0d7de" stroke-width="0.5"/>
+<line x1="442" y1="70" x2="442" y2="292" stroke="#d0d7de" stroke-width="0.5"/>
+
+<circle cx="45" cy="88" r="2.5" fill="#8c959f"/>
+<text class="t" x="56" y="88" dominant-baseline="central" fill="#57606a">角度窗 + 硬距离截断</text>
+<circle cx="45" cy="122" r="2.5" fill="#8c959f"/>
+<text class="t" x="56" y="122" dominant-baseline="central" fill="#57606a">每帧掷骰，无记忆</text>
+<circle cx="45" cy="156" r="2.5" fill="#8c959f"/>
+<text class="t" x="56" y="156" dominant-baseline="central" fill="#57606a">无层 / CZ / 地形修正</text>
+<circle cx="45" cy="190" r="2.5" fill="#8c959f"/>
+<text class="t" x="56" y="190" dominant-baseline="central" fill="#57606a">被动单程，主动退化</text>
+<circle cx="45" cy="224" r="2.5" fill="#8c959f"/>
+<text class="t" x="56" y="224" dominant-baseline="central" fill="#57606a">诱饵必干扰、必锁定</text>
+<circle cx="45" cy="258" r="2.5" fill="#8c959f"/>
+<text class="t" x="56" y="258" dominant-baseline="central" fill="#57606a">所有鱼雷同一套参数</text>
+
+<circle cx="250" cy="88" r="2.5" fill="#54aeff"/>
+<text class="t" x="261" y="88" dominant-baseline="central" fill="#1f2328">声呐方程 + sigmoid</text>
+<circle cx="250" cy="122" r="2.5" fill="#54aeff"/>
+<text class="t" x="261" y="122" dominant-baseline="central" fill="#1f2328">dwell 积累，弱信号浮现</text>
+<circle cx="250" cy="156" r="2.5" fill="#54aeff"/>
+<text class="t" x="261" y="156" dominant-baseline="central" fill="#1f2328">层增益 / CZ / 地形遮蔽</text>
+<circle cx="250" cy="190" r="2.5" fill="#54aeff"/>
+<text class="t" x="261" y="190" dominant-baseline="central" fill="#1f2328">双程方程 + 目标真实 TS</text>
+<circle cx="250" cy="224" r="2.5" fill="#54aeff"/>
+<text class="t" x="261" y="224" dominant-baseline="central" fill="#1f2328">先被骗，后按距离时间识破</text>
+<circle cx="250" cy="258" r="2.5" fill="#54aeff"/>
+<text class="t" x="261" y="258" dominant-baseline="central" fill="#1f2328">ECCM 按服役年代分级</text>
+
+<circle cx="455" cy="88" r="2.5" fill="#1a7f37"/>
+<text class="t" x="466" y="88" dominant-baseline="central" fill="#1f2328">物理自洽，环境真实响应</text>
+<circle cx="455" cy="122" r="2.5" fill="#1a7f37"/>
+<text class="t" x="466" y="122" dominant-baseline="central" fill="#1f2328">弱接触可浮现</text>
+<circle cx="455" cy="156" r="2.5" fill="#1a7f37"/>
+<text class="t" x="466" y="156" dominant-baseline="central" fill="#1f2328">全项可配置可回退</text>
+<line x1="450" y1="180" x2="640" y2="180" stroke="#d0d7de" stroke-width="0.5"/>
+<circle cx="455" cy="200" r="2.5" fill="#bf8700"/>
+<text class="t" x="466" y="200" dominant-baseline="central" fill="#1f2328">参数多需标定</text>
+<circle cx="455" cy="234" r="2.5" fill="#bf8700"/>
+<text class="t" x="466" y="234" dominant-baseline="central" fill="#1f2328">依赖反射，计算略增</text>
+<circle cx="455" cy="268" r="2.5" fill="#bf8700"/>
+<text class="t" x="466" y="268" dominant-baseline="central" fill="#1f2328">不如原生直观可预测</text>
+
+<text class="t" x="40" y="310" fill="#57606a">绿点＝优势　·　琥珀点＝代价　·　每项均可独立开关回退原生</text>
+</svg>
