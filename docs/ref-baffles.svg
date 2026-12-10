@@ -1,0 +1,28 @@
+<svg width="100%" viewBox="0 0 680 290" role="img" xmlns="http://www.w3.org/2000/svg" font-family="Microsoft YaHei, 'PingFang SC', 'Hiragino Sans GB', sans-serif">
+<title>艇尾盲区 baffles 的现实参照与软化</title>
+<desc>潜艇螺旋桨噪声在艇尾形成听觉盲区；原生是硬阈值截断，本 mod 改为线性渐变惩罚。</desc>
+<defs>
+<style>
+.h{font-size:14px;font-weight:600}
+.t{font-size:12px;font-weight:400}
+</style>
+</defs>
+<text class="h" x="40" y="28" fill="#1f2328">艇尾盲区：螺旋桨噪声遮蔽后方来声</text>
+
+<path d="M300 118 L340 118 L350 96 L350 140 L340 118 Z" fill="#1f2328"/>
+<rect x="350" y="110" width="60" height="16" rx="3" fill="#8c959f"/>
+<text class="t" x="352" y="102" fill="#59636e">艇艏 →</text>
+<circle cx="288" cy="118" r="4" fill="#59636e"/>
+<text class="t" x="286" y="140" text-anchor="middle" fill="#59636e">螺旋桨</text>
+
+<path d="M300 118 L120 40" fill="none" stroke="#eaeef2" stroke-width="1"/>
+<path d="M300 118 L120 196" fill="none" stroke="#eaeef2" stroke-width="1"/>
+<path d="M300 118 L150 118" fill="none" stroke="#cf222e" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text class="t" x="100" y="52" text-anchor="middle" fill="#59636e">舷角 150°</text>
+<text class="t" x="96" y="212" text-anchor="middle" fill="#59636e">舷角 210°(=−150°)</text>
+<text class="t" x="120" y="112" text-anchor="end" fill="#cf222e">正艇尾 180°</text>
+
+<rect x="40" y="228" width="600" height="52" rx="8" fill="#f6f8fa"/>
+<text class="t" x="54" y="246" dominant-baseline="central" fill="#1f2328">原生：|舷角| &gt; 150° 即硬扣 −300dB　　本 mod：150°→180° 线性从 0 升到 300dB，正艇尾仍满惩罚</text>
+<text class="t" x="54" y="266" dominant-baseline="central" fill="#59636e">仅软化玩家艇自己的水平盲区；敌舰监听玩家、垂直盲区仍保持原生硬惩罚，避免玩家更易被发现。</text>
+</svg>
