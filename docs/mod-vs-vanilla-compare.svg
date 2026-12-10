@@ -1,0 +1,84 @@
+<svg width="100%" viewBox="0 0 680 450" role="img" xmlns="http://www.w3.org/2000/svg" font-family="Microsoft YaHei, 'PingFang SC', 'Hiragino Sans GB', sans-serif">
+<title>本 mod 与原生声呐处理差异（L0–L13）</title>
+<desc>七项对比：探测模型、时间积累、传播环境、主动与辐射、反诱饵、监听方与频段、开关与代价。绿色为优势，琥珀为代价，每项均可独立回退原生。</desc>
+<defs>
+<style>
+:root{--fg:#1f2328;--mut:#57606a;--grid:#d0d7de;--blue:#0969da;--red:#cf222e;--green:#1a7f37;--amber:#9a6700;--gray:#8c959f}
+@media(prefers-color-scheme:dark){:root{--fg:#e6edf3;--mut:#9198a1;--grid:#3d444d;--blue:#4493f8;--red:#f85149;--green:#3fb950;--amber:#d29922;--gray:#6e7681}}
+.box{fill:none;stroke:var(--grid,#d0d7de);stroke-width:1}
+.blue{fill:var(--blue,#0969da);fill-opacity:0.10;stroke:var(--blue,#0969da);stroke-width:1}
+.ttl{font-size:14px;font-weight:600;fill:var(--fg,#1f2328)}
+.h{font-size:12px;font-weight:600;fill:var(--fg,#1f2328)}
+.lb{font-size:11px;fill:var(--mut,#57606a)}
+.sm{font-size:10px;fill:var(--mut,#57606a)}
+.good{font-size:11px;fill:var(--green,#1a7f37)}
+.cost{font-size:11px;fill:var(--amber,#9a6700)}
+</style>
+</defs>
+
+<text class="ttl" x="40" y="28">本 mod 与原生声呐处理差异 · L0–L13</text>
+<rect class="blue" x="40" y="42" width="185" height="32" rx="5"/>
+<text class="h" x="132" y="63" text-anchor="middle">原生 / 原版</text>
+<rect class="blue" x="240" y="42" width="200" height="32" rx="5"/>
+<text class="h" x="340" y="63" text-anchor="middle">本 mod</text>
+<rect class="box" x="455" y="42" width="185" height="32" rx="5"/>
+<text class="h" x="547" y="63" text-anchor="middle">效果 / 代价</text>
+<line x1="232" y1="82" x2="232" y2="408" stroke="var(--grid,#d0d7de)" stroke-width="0.5"/>
+<line x1="448" y1="82" x2="448" y2="408" stroke="var(--grid,#d0d7de)" stroke-width="0.5"/>
+
+<rect x="40" y="86" width="600" height="40" rx="5" fill="var(--grid,#d0d7de)" opacity="0.06"/>
+<circle cx="50" cy="106" r="2.5" fill="var(--gray,#8c959f)"/>
+<text class="lb" x="60" y="110">角度窗 + 硬距离截断</text>
+<circle cx="252" cy="106" r="2.5" fill="var(--blue,#0969da)"/>
+<text class="lb" x="262" y="110" fill="var(--fg,#1f2328)">声呐方程 + sigmoid 概率门</text>
+<circle cx="467" cy="106" r="2.5" fill="var(--green,#1a7f37)"/>
+<text class="good" x="477" y="110">物理自洽 · L0/L1</text>
+
+<circle cx="50" cy="150" r="2.5" fill="var(--gray,#8c959f)"/>
+<text class="lb" x="60" y="154">每帧掷骰，无记忆</text>
+<circle cx="252" cy="150" r="2.5" fill="var(--blue,#0969da)"/>
+<text class="lb" x="262" y="154" fill="var(--fg,#1f2328)">dwell 非相干积累</text>
+<circle cx="467" cy="150" r="2.5" fill="var(--green,#1a7f37)"/>
+<text class="good" x="477" y="154">弱接触浮现 · L3-B/L9-B</text>
+
+<rect x="40" y="170" width="600" height="40" rx="5" fill="var(--grid,#d0d7de)" opacity="0.06"/>
+<circle cx="50" cy="190" r="2.5" fill="var(--gray,#8c959f)"/>
+<text class="lb" x="60" y="194">无层 / CZ / 地形修正</text>
+<circle cx="252" cy="190" r="2.5" fill="var(--blue,#0969da)"/>
+<text class="lb" x="262" y="194" fill="var(--fg,#1f2328)">层增益 + CZ + 地形 + 连续化</text>
+<circle cx="467" cy="190" r="2.5" fill="var(--green,#1a7f37)"/>
+<text class="good" x="477" y="194">环境真实响应 · L2/L10-C</text>
+
+<circle cx="50" cy="234" r="2.5" fill="var(--gray,#8c959f)"/>
+<text class="lb" x="60" y="238">被动单程；主动退化；噪声全向</text>
+<circle cx="252" cy="234" r="2.5" fill="var(--blue,#0969da)"/>
+<text class="lb" x="262" y="238" fill="var(--fg,#1f2328)">双程方程 + 真实 TS；L7 隐身 + L11 方向性</text>
+<circle cx="467" cy="234" r="2.5" fill="var(--green,#1a7f37)"/>
+<text class="good" x="477" y="238">更短更精 / 更难被发现</text>
+
+<rect x="40" y="254" width="600" height="40" rx="5" fill="var(--grid,#d0d7de)" opacity="0.06"/>
+<circle cx="50" cy="274" r="2.5" fill="var(--gray,#8c959f)"/>
+<text class="lb" x="60" y="278">诱饵必干扰、必锁定</text>
+<circle cx="252" cy="274" r="2.5" fill="var(--blue,#0969da)"/>
+<text class="lb" x="262" y="278" fill="var(--fg,#1f2328)">先被骗，后按距离×时间识破；ECCM 分级</text>
+<circle cx="467" cy="274" r="2.5" fill="var(--green,#1a7f37)"/>
+<text class="good" x="477" y="278">反对抗按年代 · L6/L8</text>
+
+<circle cx="50" cy="318" r="2.5" fill="var(--gray,#8c959f)"/>
+<text class="lb" x="60" y="322">潜艇侧纯原生；频段仅显示</text>
+<circle cx="252" cy="318" r="2.5" fill="var(--blue,#0969da)"/>
+<text class="lb" x="262" y="322" fill="var(--fg,#1f2328)">L9–L13 监听方增强；Hz/TL/噪声谱落地</text>
+<circle cx="467" cy="318" r="2.5" fill="var(--green,#1a7f37)"/>
+<text class="good" x="477" y="322">全频段标定 · L9–L13</text>
+
+<rect x="40" y="338" width="600" height="40" rx="5" fill="var(--grid,#d0d7de)" opacity="0.06"/>
+<circle cx="50" cy="358" r="2.5" fill="var(--gray,#8c959f)"/>
+<text class="lb" x="60" y="362">参数少、直观可预测</text>
+<circle cx="252" cy="358" r="2.5" fill="var(--blue,#0969da)"/>
+<text class="lb" x="262" y="362" fill="var(--fg,#1f2328)">全项配置化，独立开关回退原生</text>
+<circle cx="467" cy="358" r="2.5" fill="var(--amber,#9a6700)"/>
+<text class="cost" x="477" y="362">需标定、反射开销略增</text>
+
+<line x1="40" y1="408" x2="640" y2="408" stroke="var(--grid,#d0d7de)" stroke-width="0.5"/>
+<text class="sm" x="40" y="428">绿点＝优势　·　琥珀点＝代价　·　每项均可独立开关回退原生</text>
+</svg>
