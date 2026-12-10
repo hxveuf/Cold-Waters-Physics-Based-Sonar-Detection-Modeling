@@ -1,0 +1,68 @@
+<svg width="100%" viewBox="0 0 680 430" role="img" xmlns="http://www.w3.org/2000/svg" font-family="Microsoft YaHei, 'PingFang SC', 'Hiragino Sans GB', sans-serif">
+<title>L10 监听方三项修正原理图</title>
+<desc>A 空化源级：原生随航速递减改为临界航速以下不附加、以上线性爬升至 +12 dB；B 固定阈值改为带 P_up/P_down 迟滞的 sigmoid 概率门；C 跨层硬跳改线性 ramp、会聚区分档改高斯主瓣。三项均作用于监听方。</desc>
+<defs>
+<style>
+:root{--fg:#1f2328;--mut:#57606a;--grid:#d0d7de;--blue:#0969da;--red:#cf222e;--green:#1a7f37;--gray:#8c959f}
+@media(prefers-color-scheme:dark){:root{--fg:#e6edf3;--mut:#9198a1;--grid:#3d444d;--blue:#4493f8;--red:#f85149;--green:#3fb950;--gray:#6e7681}}
+.panel{fill:none;stroke:var(--grid,#d0d7de);stroke-width:1}
+.ttl{font-size:13px;font-weight:600;fill:var(--fg,#1f2328)}
+.lb{font-size:11px;fill:var(--mut,#57606a)}
+.sm{font-size:10px;fill:var(--mut,#57606a)}
+.val{font-size:11px;font-weight:600;fill:var(--fg,#1f2328)}
+</style>
+</defs>
+
+<text class="ttl" x="40" y="22">A · 空化源级：安静航速隐蔽，越阈后被动锁定</text>
+<rect class="panel" x="40" y="32" width="600" height="96"/>
+<line x1="70" y1="46" x2="70" y2="108" stroke="var(--grid,#d0d7de)"/>
+<line x1="70" y1="108" x2="620" y2="108" stroke="var(--grid,#d0d7de)"/>
+<text class="sm" x="64" y="50" text-anchor="end">+12</text>
+<text class="sm" x="64" y="110" text-anchor="end">0</text>
+<path d="M70 56 L620 98" fill="none" stroke="var(--blue,#0969da)" stroke-width="2.2"/>
+<polyline points="70,108 200,108 262,56 620,56" fill="none" stroke="var(--red,#cf222e)" stroke-width="2.8"/>
+<line x1="200" y1="40" x2="200" y2="108" stroke="var(--red,#cf222e)" stroke-dasharray="4 3"/>
+<text class="sm" x="200" y="122" text-anchor="middle" fill="var(--red,#cf222e)">Vc 8.6kn</text>
+<text class="sm" x="620" y="122" text-anchor="end">航速 →</text>
+<text class="lb" x="330" y="76" fill="var(--blue,#0969da)">原生：递减（反现实）</text>
+<text class="lb" x="430" y="46" fill="var(--red,#cf222e)">L10-A：+12 dB 饱和</text>
+
+<text class="ttl" x="40" y="152">B · 概率判决：固定阈值 → sigmoid 迟滞门</text>
+<rect class="panel" x="40" y="162" width="600" height="96"/>
+<rect x="368" y="172" width="74" height="76" fill="var(--green,#1a7f37)" opacity="0.10"/>
+<line x1="70" y1="172" x2="70" y2="238" stroke="var(--grid,#d0d7de)"/>
+<line x1="70" y1="238" x2="620" y2="238" stroke="var(--grid,#d0d7de)"/>
+<line x1="368" y1="172" x2="368" y2="238" stroke="var(--green,#1a7f37)" stroke-dasharray="4 3"/>
+<line x1="442" y1="172" x2="442" y2="238" stroke="var(--green,#1a7f37)" stroke-dasharray="4 3"/>
+<path d="M70 237 C300 237 330 226 368 214 C404 202 414 190 442 186 C500 178 560 174 620 174" fill="none" stroke="var(--blue,#0969da)" stroke-width="2.8"/>
+<text class="sm" x="64" y="176" text-anchor="end">P=1</text>
+<text class="sm" x="64" y="240" text-anchor="end">0</text>
+<text class="sm" x="368" y="252" text-anchor="middle" fill="var(--green,#1a7f37)">P_down 7</text>
+<text class="sm" x="442" y="252" text-anchor="middle" fill="var(--green,#1a7f37)">P_up 10</text>
+<text class="sm" x="620" y="252" text-anchor="end">SNR (dB) →</text>
+<text class="lb" x="505" y="192" fill="var(--blue,#0969da)">发现概率平滑上升</text>
+
+<text class="ttl" x="40" y="286">C · 传播增益连续化：消除硬边界</text>
+<rect class="panel" x="40" y="296" width="292" height="118"/>
+<text class="val" x="55" y="316">跨层惩罚</text>
+<line x1="55" y1="326" x2="55" y2="394" stroke="var(--grid,#d0d7de)"/>
+<line x1="55" y1="394" x2="315" y2="394" stroke="var(--grid,#d0d7de)"/>
+<polyline points="55,340 175,340 175,382 315,382" fill="none" stroke="var(--gray,#8c959f)" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="55,340 175,361 315,382" fill="none" stroke="var(--red,#cf222e)" stroke-width="2.8"/>
+<text class="sm" x="72" y="334" fill="var(--gray,#8c959f)">原生硬跳</text>
+<text class="sm" x="205" y="352" fill="var(--red,#cf222e)">线性 ramp</text>
+<text class="sm" x="55" y="408">俯角 −θ</text>
+<text class="sm" x="315" y="408" text-anchor="end">+θ</text>
+
+<rect class="panel" x="348" y="296" width="292" height="118"/>
+<text class="val" x="363" y="316">会聚区增益</text>
+<line x1="363" y1="326" x2="363" y2="394" stroke="var(--grid,#d0d7de)"/>
+<line x1="363" y1="394" x2="620" y2="394" stroke="var(--grid,#d0d7de)"/>
+<rect x="385" y="372" width="30" height="22" fill="var(--gray,#8c959f)" opacity="0.28"/>
+<rect x="432" y="330" width="30" height="64" fill="var(--gray,#8c959f)" opacity="0.28"/>
+<rect x="479" y="366" width="30" height="28" fill="var(--gray,#8c959f)" opacity="0.28"/>
+<path d="M363 394 C410 394 418 322 470 322 C522 322 530 394 620 394" fill="none" stroke="var(--red,#cf222e)" stroke-width="2.8"/>
+<text class="sm" x="388" y="326" fill="var(--gray,#8c959f)">原生分档</text>
+<text class="sm" x="470" y="314" text-anchor="middle" fill="var(--red,#cf222e)">高斯主瓣</text>
+<text class="sm" x="500" y="408">同层满值 / 海底反射仍原生</text>
+</svg>
