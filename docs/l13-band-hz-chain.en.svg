@@ -1,0 +1,91 @@
+<svg width="100%" viewBox="0 0 680 500" role="img" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+<title>L13 band↔Hz calibration and range-dependent propagation diagram</title>
+<desc>Band labels map through the L13-A calibration table to effective absorption coefficients, feeding four independent TL use sites (blue = player, green = enemy; solid = passive, dashed = active); the L13-D Wenz noise offset feeds the existing L12 SNR anchor; with L13 on, the fixed ±6 dB of L12-A1/A2 are neutralised. Colour code: blue = player chain, green = enemy chain.</desc>
+<defs>
+<style>
+:root{--fg:#1f2328;--mut:#57606a;--grid:#d0d7de;--blue:#0969da;--red:#cf222e;--green:#1a7f37;--gray:#8c959f}
+@media(prefers-color-scheme:dark){:root{--fg:#e6edf3;--mut:#9198a1;--grid:#3d444d;--blue:#4493f8;--red:#f85149;--green:#3fb950;--gray:#6e7681}}
+.box{fill:none;stroke:var(--grid,#d0d7de);stroke-width:1}
+.blue{fill:var(--blue,#0969da);fill-opacity:0.12;stroke:var(--blue,#0969da);stroke-width:1.2}
+.green{fill:var(--green,#1a7f37);fill-opacity:0.12;stroke:var(--green,#1a7f37);stroke-width:1.2}
+.ttl{font-size:13px;font-weight:600;fill:var(--fg,#1f2328)}
+.val{font-size:12px;font-weight:600;fill:var(--fg,#1f2328)}
+.lb{font-size:11px;fill:var(--mut,#57606a)}
+.sm{font-size:10px;fill:var(--mut,#57606a)}
+.flow{stroke:var(--mut,#57606a);stroke-width:1.3;fill:none}
+</style>
+<marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0 0 L7 3 L0 6 Z" fill="var(--mut,#57606a)"/>
+</marker>
+</defs>
+
+<text class="ttl" x="40" y="24" textLength="614" lengthAdjust="spacingAndGlyphs">L13: band → Hz calibration → range-dependent propagation (blue = player chain　green = enemy chain)</text>
+<rect class="box" x="40" y="34" width="600" height="44" rx="6"/>
+<text class="val" x="55" y="53">[L13 Band Hz] calibration table</text>
+<text class="sm" x="55" y="68">Representative frequency · Thorp α · Scale 0.2</text>
+<rect class="blue" x="270" y="43" width="50" height="26" rx="5"/>
+<text class="val" x="295" y="60" text-anchor="middle">VL</text>
+<rect class="blue" x="330" y="43" width="50" height="26" rx="5"/>
+<text class="val" x="355" y="60" text-anchor="middle">L</text>
+<rect class="blue" x="390" y="43" width="50" height="26" rx="5"/>
+<text class="val" x="415" y="60" text-anchor="middle">M</text>
+<rect class="blue" x="450" y="43" width="50" height="26" rx="5"/>
+<text class="val" x="475" y="60" text-anchor="middle">H</text>
+
+<path class="flow" d="M150 78 V100" marker-end="url(#arrow)"/>
+<rect class="box" x="40" y="102" width="230" height="62" rx="6"/>
+<text class="val" x="55" y="123">L13-A data table</text>
+<text class="lb" x="55" y="141">α_eff = 0.8 + Scale×(α−0.8)</text>
+<text class="sm" x="55" y="157">clamp ≥ 0 · config-only, zero IL</text>
+<path class="flow" d="M270 133 H296" marker-end="url(#arrow)"/>
+<rect class="blue" x="298" y="112" width="168" height="42" rx="6"/>
+<text class="val" x="382" y="130" text-anchor="middle">Range-dependent TL</text>
+<text class="lb" x="382" y="147" text-anchor="middle">Not a fixed dB offset</text>
+<path class="flow" d="M466 133 H486" marker-end="url(#arrow)"/>
+<rect class="box" x="488" y="112" width="152" height="42" rx="6"/>
+<text class="val" x="564" y="130" text-anchor="middle">L13-B / C</text>
+<text class="lb" x="564" y="147" text-anchor="middle">Passive / active correction</text>
+<text class="sm" x="298" y="176" textLength="356" lengthAdjust="spacingAndGlyphs">Does not change the global attenuationFactor field; only four TL use sites are replaced</text>
+
+<path class="flow" d="M355 78 V190 H665 V202 H150 V204" marker-end="url(#arrow)"/>
+<rect class="box" x="40" y="206" width="230" height="118" rx="6"/>
+<text class="val" x="55" y="227">Four TL use sites</text>
+<text class="lb" x="55" y="246">CheckSingleSonar × 2</text>
+<text class="lb" x="55" y="264">SonarCheck × 2</text>
+<text class="sm" x="55" y="288">By the actual listener</text>
+<text class="sm" x="55" y="306">and mode-selected band</text>
+<path class="flow" d="M270 226 H296" marker-end="url(#arrow)"/>
+<path class="flow" d="M270 251 H296" marker-end="url(#arrow)"/>
+<path class="flow" d="M270 276 H296" marker-end="url(#arrow)"/>
+<path class="flow" d="M270 301 H296" marker-end="url(#arrow)"/>
+<rect class="blue" x="298" y="216" width="180" height="22" rx="4"/>
+<text class="sm" x="388" y="231" text-anchor="middle" fill="var(--blue,#0969da)">Player passive · pt</text>
+<rect class="blue" x="298" y="242" width="180" height="22" rx="4"/>
+<text class="sm" x="388" y="257" text-anchor="middle" fill="var(--blue,#0969da)">Player active · pa</text>
+<rect class="green" x="298" y="268" width="180" height="22" rx="4"/>
+<text class="sm" x="388" y="283" text-anchor="middle" fill="var(--green,#1a7f37)">Enemy passive · et</text>
+<rect class="green" x="298" y="294" width="180" height="22" rx="4"/>
+<text class="sm" x="388" y="309" text-anchor="middle" fill="var(--green,#1a7f37)">Enemy active · ea</text>
+<path class="flow" d="M478 258 H486" marker-end="url(#arrow)"/>
+<rect class="box" x="488" y="234" width="152" height="50" rx="6"/>
+<text class="val" x="564" y="254" text-anchor="middle" textLength="206" lengthAdjust="spacingAndGlyphs">Four chains computed independently</text>
+<text class="lb" x="564" y="272" text-anchor="middle">ea no longer misrecorded as pt</text>
+<text class="sm" x="298" y="332" textLength="356" lengthAdjust="spacingAndGlyphs">Active equation natively uses 2·TL, so the band penalty doubles automatically</text>
+
+<path class="flow" d="M640 78 H670 V344 H150 V347" marker-end="url(#arrow)"/>
+<rect class="box" x="40" y="349" width="230" height="62" rx="6"/>
+<text class="val" x="55" y="370">L13-D Wenz ΔNL(f)</text>
+<text class="lb" x="55" y="388">VL +1.2 / H −1.6 dB</text>
+<text class="sm" x="55" y="404">NoiseScale 0.2 · independent of TL</text>
+<path class="flow" d="M270 380 H296" marker-end="url(#arrow)"/>
+<rect class="green" x="298" y="360" width="180" height="40" rx="5"/>
+<text class="val" x="388" y="385" text-anchor="middle" fill="var(--green,#1a7f37)">Existing L12 SNR anchor</text>
+<path class="flow" d="M478 380 H486" marker-end="url(#arrow)"/>
+<rect class="box" x="488" y="356" width="152" height="48" rx="6"/>
+<text class="val" x="564" y="376" text-anchor="middle">Passive SNR − ΔNL</text>
+<text class="lb" x="564" y="393" text-anchor="middle">Low-frequency noise lowers SNR</text>
+<text class="sm" x="298" y="424">Noise spectrum can be enabled independently with L12 off</text>
+
+<line x1="40" y1="444" x2="640" y2="444" stroke="var(--grid,#d0d7de)"/>
+<text class="sm" x="40" y="464" textLength="614" lengthAdjust="spacingAndGlyphs">With L13 on, L12-A1 +6 / A2 −6 dB are auto-neutralised; A3 precision and B readout retained · off by default</text>
+</svg>
