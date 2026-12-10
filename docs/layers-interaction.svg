@@ -1,0 +1,65 @@
+<svg width="100%" viewBox="0 0 680 400" role="img" xmlns="http://www.w3.org/2000/svg" font-family="Microsoft YaHei, 'PingFang SC', 'Hiragino Sans GB', sans-serif">
+<title>共形声学分块 L0-L9 相互作用图</title>
+<desc>鱼雷导引头侧以 L0 经验门或 L1 声呐方程二选一为入口，Snr 模式叠加 L2 至 L5 增强后经 sigmoid 得到发现概率，L6 至 L8 负责反诱饵与年代分级调参；潜艇侧 L9 独立 patch 被动声呐方程。</desc>
+<defs>
+<marker id="arrowhead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M2 1L8 5L2 9" fill="none" stroke="#59636e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</marker>
+<style>
+.th { font-size:14px; font-weight:600; }
+.t { font-size:14px; font-weight:400; }
+.ts { font-size:12px; font-weight:400; }
+.arr { stroke:#59636e; stroke-width:1.5; marker-end:url(#arrowhead); }
+</style>
+</defs>
+<rect x="40" y="40" width="410" height="340" rx="20" fill="#ddf4ff" stroke="#54aeff" stroke-width="0.5"/>
+<text class="th" x="60" y="64" fill="#0969da">鱼雷导引头侧 · 攻击方探测</text>
+<text class="ts" x="245" y="94" text-anchor="middle" fill="#59636e">检测模型二选一（DetectionModel）</text>
+<rect x="58" y="104" width="175" height="52" rx="10" fill="#ffffff" stroke="#d1d9e0" stroke-width="0.5"/>
+<text class="t" x="145" y="123" text-anchor="middle" dominant-baseline="central" fill="#1f2328">Empirical</text>
+<text class="ts" x="145" y="141" text-anchor="middle" dominant-baseline="central" fill="#59636e">L0 经验概率门</text>
+<text class="t" x="250" y="130" text-anchor="middle" dominant-baseline="central" fill="#59636e">或</text>
+<rect x="257" y="104" width="175" height="52" rx="10" fill="#ffffff" stroke="#d1d9e0" stroke-width="0.5"/>
+<text class="t" x="344" y="123" text-anchor="middle" dominant-baseline="central" fill="#1f2328">Snr</text>
+<text class="ts" x="344" y="141" text-anchor="middle" dominant-baseline="central" fill="#59636e">L1 声呐方程</text>
+<line class="arr" x1="245" y1="158" x2="245" y2="172"/>
+<text class="ts" x="58" y="188" fill="#59636e">Snr 模式下依次叠加修正：</text>
+<rect x="58" y="196" width="86" height="54" rx="10" fill="#ffffff" stroke="#d1d9e0" stroke-width="0.5"/>
+<text class="th" x="101" y="215" text-anchor="middle" dominant-baseline="central" fill="#1f2328">L2</text>
+<text class="ts" x="101" y="234" text-anchor="middle" dominant-baseline="central" fill="#59636e">传播增益</text>
+<rect x="154" y="196" width="86" height="54" rx="10" fill="#ffffff" stroke="#d1d9e0" stroke-width="0.5"/>
+<text class="th" x="197" y="215" text-anchor="middle" dominant-baseline="central" fill="#1f2328">L3</text>
+<text class="ts" x="197" y="234" text-anchor="middle" dominant-baseline="central" fill="#59636e">遮蔽·积累</text>
+<rect x="250" y="196" width="86" height="54" rx="10" fill="#ffffff" stroke="#d1d9e0" stroke-width="0.5"/>
+<text class="th" x="293" y="215" text-anchor="middle" dominant-baseline="central" fill="#1f2328">L4</text>
+<text class="ts" x="293" y="234" text-anchor="middle" dominant-baseline="central" fill="#59636e">软门·自噪</text>
+<rect x="346" y="196" width="86" height="54" rx="10" fill="#ffffff" stroke="#d1d9e0" stroke-width="0.5"/>
+<text class="th" x="389" y="215" text-anchor="middle" dominant-baseline="central" fill="#1f2328">L5</text>
+<text class="ts" x="389" y="234" text-anchor="middle" dominant-baseline="central" fill="#59636e">主动方程</text>
+<line class="arr" x1="245" y1="250" x2="245" y2="266"/>
+<rect x="140" y="268" width="210" height="40" rx="10" fill="#ffffff" stroke="#d1d9e0" stroke-width="0.5"/>
+<text class="th" x="245" y="288" text-anchor="middle" dominant-baseline="central" fill="#1f2328">sigmoid → P(发现)</text>
+<line class="arr" x1="245" y1="308" x2="245" y2="322"/>
+<text class="ts" x="58" y="336" fill="#59636e">对抗与年代分级（叠加在判据之上）：</text>
+<rect x="58" y="344" width="116" height="28" rx="8" fill="#ffffff" stroke="#d1d9e0" stroke-width="0.5"/>
+<text class="ts" x="116" y="358" text-anchor="middle" dominant-baseline="central" fill="#1f2328">L6 识破诱饵</text>
+<rect x="186" y="344" width="116" height="28" rx="8" fill="#ffffff" stroke="#d1d9e0" stroke-width="0.5"/>
+<text class="ts" x="244" y="358" text-anchor="middle" dominant-baseline="central" fill="#1f2328">L7 被动隐身</text>
+<rect x="314" y="344" width="118" height="28" rx="8" fill="#ffffff" stroke="#d1d9e0" stroke-width="0.5"/>
+<text class="ts" x="373" y="358" text-anchor="middle" dominant-baseline="central" fill="#1f2328">L8 调 L6 / L5 参数</text>
+<rect x="470" y="40" width="170" height="340" rx="20" fill="#daf6f1" stroke="#39c5cf" stroke-width="0.5"/>
+<text class="th" x="488" y="64" fill="#0f6e6a">潜艇声呐侧 · 监听方</text>
+<text class="ts" x="488" y="88" fill="#59636e">L9 独立 patch 被动方程</text>
+<rect x="486" y="100" width="138" height="52" rx="10" fill="#ffffff" stroke="#d1d9e0" stroke-width="0.5"/>
+<text class="th" x="555" y="119" text-anchor="middle" dominant-baseline="central" fill="#1f2328">L9-B</text>
+<text class="ts" x="555" y="137" text-anchor="middle" dominant-baseline="central" fill="#59636e">被动 TMA 积累</text>
+<rect x="486" y="162" width="138" height="52" rx="10" fill="#ffffff" stroke="#d1d9e0" stroke-width="0.5"/>
+<text class="th" x="555" y="181" text-anchor="middle" dominant-baseline="central" fill="#1f2328">L9-C</text>
+<text class="ts" x="555" y="199" text-anchor="middle" dominant-baseline="central" fill="#59636e">鱼雷目标过滤</text>
+<rect x="486" y="224" width="138" height="52" rx="10" fill="#ffffff" stroke="#d1d9e0" stroke-width="0.5"/>
+<text class="th" x="555" y="243" text-anchor="middle" dominant-baseline="central" fill="#1f2328">L9-D</text>
+<text class="ts" x="555" y="261" text-anchor="middle" dominant-baseline="central" fill="#59636e">软 baffles 渐变</text>
+<rect x="486" y="286" width="138" height="52" rx="10" fill="#ffffff" stroke="#d1d9e0" stroke-width="0.5"/>
+<text class="th" x="555" y="305" text-anchor="middle" dominant-baseline="central" fill="#1f2328">L9-E</text>
+<text class="ts" x="555" y="323" text-anchor="middle" dominant-baseline="central" fill="#59636e">主动损伤修复</text>
+</svg>
