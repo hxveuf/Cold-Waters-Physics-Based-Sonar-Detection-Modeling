@@ -1,0 +1,29 @@
+<svg width="100%" viewBox="0 0 680 260" role="img" xmlns="http://www.w3.org/2000/svg" font-family="Microsoft YaHei, 'PingFang SC', 'Hiragino Sans GB', sans-serif">
+<title>非相干时间积累增益的现实参照</title>
+<desc>被动声呐非相干积分增益随暴露时间按 5log10 增长，帧率掷骰会错误放大弱目标发现概率，dwell 节流与跨帧积累还原真实尺度。</desc>
+<defs>
+<style>
+.h{font-size:14px;font-weight:600}
+.t{font-size:12px;font-weight:400}
+</style>
+</defs>
+<text class="h" x="40" y="28" fill="#1f2328">非相干积分增益 G = 5·log₁₀(1 + T/dwell)</text>
+
+<line x1="70" y1="196" x2="640" y2="196" stroke="#8c959f" stroke-width="0.5"/>
+<line x1="70" y1="46" x2="70" y2="196" stroke="#8c959f" stroke-width="0.5"/>
+<text class="t" x="640" y="214" text-anchor="end" fill="#59636e">暴露时间 T（秒，对数）→</text>
+<text class="t" x="70" y="42" text-anchor="middle" fill="#59636e">增益 dB</text>
+<text class="t" x="66" y="80" text-anchor="end" fill="#8c959f">10</text>
+<text class="t" x="66" y="196" text-anchor="end" fill="#8c959f">0</text>
+<line x1="70" y1="78" x2="640" y2="78" stroke="#eaeef2" stroke-width="0.5" stroke-dasharray="3 3"/>
+
+<path d="M70 196 C 200 150, 380 108, 640 68" fill="none" stroke="#0969da" stroke-width="2.5"/>
+<circle cx="240" cy="137" r="4" fill="#0969da"/>
+<circle cx="440" cy="99" r="4" fill="#0969da"/>
+<text class="t" x="240" y="128" text-anchor="middle" fill="#0969da">+3dB</text>
+<text class="t" x="440" y="90" text-anchor="middle" fill="#0969da">+6dB</text>
+<text class="t" x="300" y="150" fill="#0969da">积分增益（ hypoth 1.5dB/倍增）</text>
+
+<rect x="70" y="226" width="570" height="30" rx="6" fill="#f6f8fa"/>
+<text class="t" x="82" y="241" dominant-baseline="central" fill="#1f2328"> frame-level 每帧掷骰：P=0.1 的弱接触 1 秒被刷成 ~99%（错误）　·　 dwell 节流：约 2s 一次独立判决，符合真实被动声呐尺度</text>
+</svg>
