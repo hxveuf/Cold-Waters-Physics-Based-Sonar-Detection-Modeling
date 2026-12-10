@@ -1,0 +1,54 @@
+<svg width="100%" viewBox="0 0 680 300" role="img" xmlns="http://www.w3.org/2000/svg" font-family="Microsoft YaHei, 'PingFang SC', 'Hiragino Sans GB', sans-serif">
+<title>被动单程与主动双程声呐方程原理图</title>
+<desc>被动声呐接收目标自身噪声，只经历单程传播损失 TL；主动声呐发射 ping 后接收目标回波，经历去程与回程两次 TL，但获得目标强度 TS 信息。</desc>
+<defs>
+<style>
+:root{--fg:#1f2328;--mut:#57606a;--grid:#d0d7de;--blue:#0969da;--green:#1a7f37;--purple:#8250df}
+@media(prefers-color-scheme:dark){:root{--fg:#e6edf3;--mut:#9198a1;--grid:#3d444d;--blue:#4493f8;--green:#3fb950;--purple:#a371f7}}
+.box{fill:none;stroke:var(--grid,#d0d7de);stroke-width:1}
+.green{fill:var(--green,#1a7f37);fill-opacity:0.10;stroke:var(--green,#1a7f37);stroke-width:1}
+.blue{fill:var(--blue,#0969da);fill-opacity:0.10;stroke:var(--blue,#0969da);stroke-width:1}
+.purple{fill:var(--purple,#8250df);fill-opacity:0.10;stroke:var(--purple,#8250df);stroke-width:1}
+.ttl{font-size:14px;font-weight:600;fill:var(--fg,#1f2328)}
+.val{font-size:12px;font-weight:600;fill:var(--fg,#1f2328)}
+.lb{font-size:11px;fill:var(--mut,#57606a)}
+.sm{font-size:10px;fill:var(--mut,#57606a)}
+.flow{stroke:var(--mut,#57606a);stroke-width:1.3;fill:none}
+</style>
+<marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0 0 L7 3 L0 6 Z" fill="var(--mut,#57606a)"/>
+</marker>
+</defs>
+
+<text class="ttl" x="40" y="28">被动单程 · 主动双程：声呐方程的两条链</text>
+
+<text class="val" x="40" y="60" fill="var(--green,#1a7f37)">被动声呐 · 单程</text>
+<rect class="green" x="40" y="72" width="90" height="40" rx="5"/>
+<text class="val" x="85" y="97" text-anchor="middle">目标</text>
+<text class="lb" x="142" y="97">自身噪声 SL</text>
+<path class="flow" d="M210 92 H430" stroke="var(--green,#1a7f37)" marker-end="url(#arrow)"/>
+<text class="lb" x="320" y="85" text-anchor="middle">传播损失 TL（单程）</text>
+<rect class="green" x="440" y="72" width="90" height="40" rx="5"/>
+<text class="val" x="485" y="97" text-anchor="middle">听者</text>
+<rect class="box" x="550" y="72" width="90" height="40" rx="5"/>
+<text class="val" x="595" y="97" text-anchor="middle">SL−TL−NL</text>
+
+<line x1="40" y1="132" x2="640" y2="132" stroke="var(--grid,#d0d7de)" stroke-width="0.5"/>
+
+<text class="val" x="40" y="162" fill="var(--blue,#0969da)">主动声呐 · 双程</text>
+<rect class="blue" x="40" y="176" width="90" height="40" rx="5"/>
+<text class="val" x="85" y="201" text-anchor="middle">发射 ping</text>
+<path class="flow" d="M130 188 H380" stroke="var(--blue,#0969da)" marker-end="url(#arrow)"/>
+<text class="lb" x="255" y="181" text-anchor="middle">去程 TL</text>
+<rect class="purple" x="390" y="176" width="90" height="40" rx="5"/>
+<text class="val" x="435" y="201" text-anchor="middle">目标 TS</text>
+<path class="flow" d="M390 214 H140" stroke="var(--purple,#8250df)" marker-end="url(#arrow)"/>
+<text class="lb" x="265" y="228" text-anchor="middle">回程 TL</text>
+<rect class="box" x="500" y="176" width="140" height="40" rx="5"/>
+<text class="val" x="570" y="195" text-anchor="middle">SL−2TL+TS−NL</text>
+<text class="sm" x="570" y="211" text-anchor="middle">回波强度 ∝ 目标 TS</text>
+
+<rect x="40" y="244" width="600" height="42" rx="5" fill="var(--grid,#d0d7de)" opacity="0.08"/>
+<text class="sm" x="55" y="262">关键差异：被动只收目标自己发出的噪声（单程）；主动自己发射再收回波（双程）。</text>
+<text class="sm" x="55" y="278">回程再损失一次 TL，但换来与目标艇型强相关的反射强度 TS。</text>
+</svg>
