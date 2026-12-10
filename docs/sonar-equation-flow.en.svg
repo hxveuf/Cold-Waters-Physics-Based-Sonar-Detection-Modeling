@@ -1,0 +1,54 @@
+<svg width="100%" viewBox="0 0 680 300" role="img" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+<title>Passive one-way and active two-way sonar-equation diagram</title>
+<desc>Passive sonar receives the target own noise through a single transmission loss TL; active sonar emits a ping and receives the echo, incurring TL twice (outbound and return) but gaining target-strength TS information.</desc>
+<defs>
+<style>
+:root{--fg:#1f2328;--mut:#57606a;--grid:#d0d7de;--blue:#0969da;--green:#1a7f37;--purple:#8250df}
+@media(prefers-color-scheme:dark){:root{--fg:#e6edf3;--mut:#9198a1;--grid:#3d444d;--blue:#4493f8;--green:#3fb950;--purple:#a371f7}}
+.box{fill:none;stroke:var(--grid,#d0d7de);stroke-width:1}
+.green{fill:var(--green,#1a7f37);fill-opacity:0.10;stroke:var(--green,#1a7f37);stroke-width:1}
+.blue{fill:var(--blue,#0969da);fill-opacity:0.10;stroke:var(--blue,#0969da);stroke-width:1}
+.purple{fill:var(--purple,#8250df);fill-opacity:0.10;stroke:var(--purple,#8250df);stroke-width:1}
+.ttl{font-size:14px;font-weight:600;fill:var(--fg,#1f2328)}
+.val{font-size:12px;font-weight:600;fill:var(--fg,#1f2328)}
+.lb{font-size:11px;fill:var(--mut,#57606a)}
+.sm{font-size:10px;fill:var(--mut,#57606a)}
+.flow{stroke:var(--mut,#57606a);stroke-width:1.3;fill:none}
+</style>
+<marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0 0 L7 3 L0 6 Z" fill="var(--mut,#57606a)"/>
+</marker>
+</defs>
+
+<text class="ttl" x="40" y="28">Passive one-way · active two-way: two chains of the sonar equation</text>
+
+<text class="val" x="40" y="60" fill="var(--green,#1a7f37)">Passive sonar · one-way</text>
+<rect class="green" x="40" y="72" width="90" height="40" rx="5"/>
+<text class="val" x="85" y="97" text-anchor="middle">Target</text>
+<text class="lb" x="142" y="97">Self-noise SL</text>
+<path class="flow" d="M210 92 H430" stroke="var(--green,#1a7f37)" marker-end="url(#arrow)"/>
+<text class="lb" x="320" y="85" text-anchor="middle">Transmission loss TL (one-way)</text>
+<rect class="green" x="440" y="72" width="90" height="40" rx="5"/>
+<text class="val" x="485" y="97" text-anchor="middle">Listener</text>
+<rect class="box" x="550" y="72" width="90" height="40" rx="5"/>
+<text class="val" x="595" y="97" text-anchor="middle">SL−TL−NL</text>
+
+<line x1="40" y1="132" x2="640" y2="132" stroke="var(--grid,#d0d7de)" stroke-width="0.5"/>
+
+<text class="val" x="40" y="162" fill="var(--blue,#0969da)">Active sonar · two-way</text>
+<rect class="blue" x="40" y="176" width="90" height="40" rx="5"/>
+<text class="val" x="85" y="201" text-anchor="middle">Emit ping</text>
+<path class="flow" d="M130 188 H380" stroke="var(--blue,#0969da)" marker-end="url(#arrow)"/>
+<text class="lb" x="255" y="181" text-anchor="middle">Outbound TL</text>
+<rect class="purple" x="390" y="176" width="90" height="40" rx="5"/>
+<text class="val" x="435" y="201" text-anchor="middle">Target TS</text>
+<path class="flow" d="M390 214 H140" stroke="var(--purple,#8250df)" marker-end="url(#arrow)"/>
+<text class="lb" x="265" y="228" text-anchor="middle">Return TL</text>
+<rect class="box" x="500" y="176" width="140" height="40" rx="5"/>
+<text class="val" x="570" y="195" text-anchor="middle">SL−2TL+TS−NL</text>
+<text class="sm" x="570" y="211" text-anchor="middle">Echo strength ∝ target TS</text>
+
+<rect x="40" y="244" width="600" height="42" rx="5" fill="var(--grid,#d0d7de)" opacity="0.08"/>
+<text class="sm" x="55" y="262" textLength="599" lengthAdjust="spacingAndGlyphs">Key difference: passive receives only the noise emitted by the target itself (one-way); active emits its own ping and receives the echo (two-way).</text>
+<text class="sm" x="55" y="278" textLength="599" lengthAdjust="spacingAndGlyphs">The return leg loses TL once more, but buys reflection strength TS, which is strongly tied to the target hull type.</text>
+</svg>
