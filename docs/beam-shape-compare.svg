@@ -1,0 +1,60 @@
+<svg width="100%" viewBox="0 0 680 380" role="img" xmlns="http://www.w3.org/2000/svg" font-family="Microsoft YaHei, 'PingFang SC', 'Hiragino Sans GB', sans-serif">
+<title>波束方向图：现实物理波束 / 本 mod 经验门 / 游戏原生角度窗</title>
+<desc>三幅定性极坐标示意对比真实连续主瓣加旁瓣、本 mod 的平顶核心加平滑尾巴与硬边界、原生矩形角度窗；下方给出归一化角度响应对比。</desc>
+<defs>
+<style>
+:root{--fg:#1f2328;--mut:#57606a;--grid:#d0d7de;--blue:#0969da;--red:#cf222e;--green:#1a7f37;--amber:#9a6700;--purple:#8250df}
+@media(prefers-color-scheme:dark){:root{--fg:#e6edf3;--mut:#9198a1;--grid:#3d444d;--blue:#4493f8;--red:#f85149;--green:#3fb950;--amber:#d29922;--purple:#a371f7}}
+.box{fill:none;stroke:var(--grid,#d0d7de);stroke-width:1}
+.ttl{font-size:14px;font-weight:600;fill:var(--fg,#1f2328)}
+.lb{font-size:11px;fill:var(--mut,#57606a)}
+.sm{font-size:10px;fill:var(--mut,#57606a)}
+.val{font-size:11px;font-weight:600;fill:var(--fg,#1f2328)}
+</style>
+</defs>
+
+<text class="ttl" x="40" y="26">波束方向图：现实物理波束、本 mod 经验门、游戏原生角度窗</text>
+
+<text class="val" x="130" y="56" text-anchor="middle" fill="var(--blue,#0969da)">真实物理波束</text>
+<path d="M50 200 A80 80 0 0 1 130 120 L130 200 Z" fill="var(--grid,#d0d7de)" opacity="0.12" stroke="var(--grid,#d0d7de)" stroke-width="0.5"/>
+<path d="M115 200 C115 158 124 128 130 120 L130 200 Z" fill="var(--blue,#0969da)" fill-opacity="0.45"/>
+<circle cx="74" cy="185" r="7" fill="var(--blue,#0969da)" fill-opacity="0.45"/>
+<text class="sm" x="72" y="173" text-anchor="middle" fill="var(--blue,#0969da)">旁瓣 ≈ −13 dB</text>
+<text class="sm" x="55" y="214">−90°</text>
+<text class="sm" x="90" y="132">−45°</text>
+<text class="sm" x="130" y="112" text-anchor="middle">0°</text>
+
+<text class="val" x="340" y="56" text-anchor="middle" fill="var(--purple,#8250df)">本 mod 经验门</text>
+<path d="M260 200 A80 80 0 0 1 340 120 L340 200 Z" fill="var(--grid,#d0d7de)" opacity="0.12" stroke="var(--grid,#d0d7de)" stroke-width="0.5"/>
+<path d="M270 200 L270 165 C292 150 315 130 340 120 L340 200 Z" fill="var(--purple,#8250df)" fill-opacity="0.30"/>
+<text class="sm" x="300" y="188" text-anchor="middle" fill="var(--purple,#8250df)">平顶核心 + 平滑尾</text>
+<text class="sm" x="265" y="214">−90°</text>
+<text class="sm" x="300" y="132">−45°</text>
+<text class="sm" x="340" y="112" text-anchor="middle">0°</text>
+
+<text class="val" x="550" y="56" text-anchor="middle" fill="var(--amber,#9a6700)">游戏原生角度窗</text>
+<path d="M470 200 A80 80 0 0 1 550 120 L550 200 Z" fill="var(--grid,#d0d7de)" opacity="0.12" stroke="var(--grid,#d0d7de)" stroke-width="0.5"/>
+<path d="M493 200 L493 143 Q520 125 550 120 L550 200 Z" fill="var(--amber,#9a6700)" fill-opacity="0.30"/>
+<text class="sm" x="510" y="188" text-anchor="middle" fill="var(--amber,#9a6700)">矩形硬窗（≤45°）</text>
+<text class="sm" x="475" y="214">−90°</text>
+<text class="sm" x="510" y="132">−45°</text>
+<text class="sm" x="550" y="112" text-anchor="middle">0°</text>
+
+<rect class="box" x="40" y="238" width="600" height="122" rx="6"/>
+<text class="val" x="55" y="258">归一化角度响应（示意）</text>
+<line x1="70" y1="270" x2="70" y2="340" stroke="var(--grid,#d0d7de)" stroke-width="1"/>
+<line x1="70" y1="340" x2="620" y2="340" stroke="var(--grid,#d0d7de)" stroke-width="1"/>
+<line x1="70" y1="275" x2="620" y2="275" stroke="var(--grid,#d0d7de)" stroke-width="0.5"/>
+<line x1="70" y1="307" x2="620" y2="307" stroke="var(--grid,#d0d7de)" stroke-width="0.5"/>
+<text class="sm" x="64" y="279" text-anchor="end">1</text>
+<text class="sm" x="64" y="311" text-anchor="end">0.5</text>
+<text class="sm" x="64" y="344" text-anchor="end">0</text>
+<line x1="296" y1="270" x2="296" y2="340" stroke="var(--blue,#0969da)" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="393" y1="270" x2="393" y2="340" stroke="var(--red,#cf222e)" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M70 275 C120 275 160 292 200 312 C240 332 280 338 300 334 C330 308 360 297 393 303 C450 313 520 326 620 332" fill="none" stroke="var(--blue,#0969da)" stroke-width="2"/>
+<path d="M70 275 H296 C330 282 360 296 393 303 V340 H620" fill="none" stroke="var(--purple,#8250df)" stroke-width="2"/>
+<path d="M70 275 H393 V340 H620" fill="none" stroke="var(--amber,#9a6700)" stroke-width="2" stroke-dasharray="5 3"/>
+<text class="sm" x="296" y="354" text-anchor="middle">核心边界 0.7</text>
+<text class="sm" x="393" y="354" text-anchor="middle">硬边界 1.0</text>
+<text class="sm" x="620" y="354" text-anchor="end">归一化偏角 ratio</text>
+</svg>
