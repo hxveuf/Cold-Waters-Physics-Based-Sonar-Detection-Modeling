@@ -1,0 +1,77 @@
+<svg width="100%" viewBox="0 0 680 560" role="img" xmlns="http://www.w3.org/2000/svg" font-family="Microsoft YaHei, 'PingFang SC', 'Hiragino Sans GB', sans-serif">
+<title>L12 实战模拟：频段配置——拖曳 VL 探得更远、主动 M/H 距离更短</title>
+<desc>上半为战术态势：玩家艇部署拖曳 VL 阵被动监听安静目标；开主动 M/H 声呐时 ping 距离缩短但解算更精。下半为按频段的相对探测距离倍率（被动 20logR、主动双程 40logR）。模型推演，非实测。</desc>
+<defs><style>
+:root{--fg:#1f2328;--mut:#57606a;--grid:#d0d7de;--blue:#0969da;--red:#cf222e;--green:#1a7f37;--gray:#8c959f;--amber:#bf8700;--purple:#8250df}
+@media(prefers-color-scheme:dark){:root{--fg:#e6edf3;--mut:#9198a1;--grid:#3d444d;--blue:#4493f8;--red:#f85149;--green:#3fb950;--gray:#6e7681;--amber:#d29922;--purple:#bc8cff}}
+.panel{fill:none;stroke:var(--grid,#d0d7de);stroke-width:1}
+.ttl{font-size:14px;font-weight:600;fill:var(--fg,#1f2328)}
+.sub{font-size:10px;fill:var(--mut,#57606a)}
+.lb{font-size:11px;fill:var(--mut,#57606a)}
+.sm{font-size:10px;fill:var(--mut,#57606a)}
+.val{font-size:11px;font-weight:600;fill:var(--fg,#1f2328)}
+.axis{stroke:var(--grid,#d0d7de);stroke-width:1}
+.grid{stroke:var(--grid,#d0d7de);stroke-width:0.5;opacity:0.6}
+.cblue{stroke:var(--blue,#0969da)}.cred{stroke:var(--red,#cf222e)}
+.cgreen{stroke:var(--green,#1a7f37)}.cambr{stroke:var(--amber,#bf8700)}
+.cgray{stroke:var(--gray,#8c959f)}.cpurple{stroke:var(--purple,#8250df)}
+</style></defs>
+<text class="ttl" x="40.0" y="24.0">L12 实战模拟 · 频段配置：被动拖曳 VL 更远 / 主动 M/H 更短</text>
+<rect class="panel" x="40.0" y="36.0" width="600.0" height="132.0" fill="none" />
+<text class="val" x="50.0" y="52.0">战术态势（俯视）</text>
+<ellipse cx="120.0" cy="100.0" rx="24.0" ry="7.0" fill="var(--gray,#8c959f)" opacity="0.55"/>
+<rect x="117.0" y="85.0" width="7.0" height="9.0" fill="var(--gray,#8c959f)" opacity="0.75"/>
+<line class="axis" x1="96.00" y1="100.00" x2="87.00" y2="91.00" />
+<line class="axis" x1="96.00" y1="100.00" x2="87.00" y2="109.00" />
+<line class="axis" x1="96.00" y1="106.00" x2="60.00" y2="120.00" />
+<rect x="34" y="118" width="30" height="5" fill="var(--blue,#0969da)" opacity="0.6"/>
+<text class="sm" x="120.0" y="140.0" text-anchor="middle">玩家艇 + 拖曳 VL（已部署）</text>
+<circle cx="560" cy="100" r="6" fill="var(--green,#1a7f37)"/>
+<text class="sm" x="560.0" y="88.0" text-anchor="middle">安静目标</text>
+<line class="axis" x1="155.00" y1="100.00" x2="548.00" y2="100.00" stroke="var(--blue,#0969da)" stroke-dasharray="5 4"/>
+<text class="sm" x="340.0" y="92.0" text-anchor="middle" fill="var(--blue,#0969da)">被动：VL +6dB → 距离 ×2.0</text>
+<polygon points="165.0,100.0 155.0,80.0 155.0,120.0" fill="var(--red,#cf222e)" opacity="0.28"/>
+<text class="sm" x="200.0" y="64.0" text-anchor="start" fill="var(--red,#cf222e)">主动 M/H ping：−6dB → 距离 ×0.71</text>
+<rect class="panel" x="40.0" y="182.0" width="600.0" height="360.0" fill="none" />
+<text class="val" x="50.0" y="198.0">推演曲线：频段 → 相对探测距离倍率（基线 L = 1.00）</text>
+<line class="axis" x1="78.00" y1="410.00" x2="618.00" y2="410.00" />
+<line class="axis" x1="78.00" y1="214.00" x2="78.00" y2="410.00" />
+<line class="grid" x1="78.00" y1="410.00" x2="618.00" y2="410.00" />
+<text class="sm" x="72.0" y="414.0" text-anchor="end">0.0</text>
+<line class="grid" x1="78.00" y1="365.45" x2="618.00" y2="365.45" />
+<text class="sm" x="72.0" y="369.5" text-anchor="end">0.5</text>
+<line class="grid" x1="78.00" y1="320.91" x2="618.00" y2="320.91" />
+<text class="sm" x="72.0" y="324.9" text-anchor="end">1.0</text>
+<line class="grid" x1="78.00" y1="276.36" x2="618.00" y2="276.36" />
+<text class="sm" x="72.0" y="280.4" text-anchor="end">1.5</text>
+<line class="grid" x1="78.00" y1="231.82" x2="618.00" y2="231.82" />
+<text class="sm" x="72.0" y="235.8" text-anchor="end">2.0</text>
+<line class="grid" x1="78.00" y1="320.91" x2="618.00" y2="320.91" stroke="var(--gray,#8c959f)" stroke-dasharray="4 3"/>
+<rect class="panel" x="104.5" y="232.2" width="34.0" height="177.8" fill="var(--blue,#0969da)" opacity="0.75"/>
+<rect class="panel" x="152.5" y="320.9" width="34.0" height="89.1" fill="var(--red,#cf222e)" opacity="0.75"/>
+<text class="sm" x="121.5" y="226.2" text-anchor="middle" fill="var(--blue,#0969da)">2.00</text>
+<text class="sm" x="169.5" y="314.9" text-anchor="middle" fill="var(--red,#cf222e)">1.00</text>
+<text class="lb" x="145.5" y="426.0" text-anchor="middle">VL</text>
+<rect class="panel" x="239.5" y="320.9" width="34.0" height="89.1" fill="var(--blue,#0969da)" opacity="0.75"/>
+<rect class="panel" x="287.5" y="320.9" width="34.0" height="89.1" fill="var(--red,#cf222e)" opacity="0.75"/>
+<text class="sm" x="256.5" y="314.9" text-anchor="middle" fill="var(--blue,#0969da)">1.00</text>
+<text class="sm" x="304.5" y="314.9" text-anchor="middle" fill="var(--red,#cf222e)">1.00</text>
+<text class="lb" x="280.5" y="426.0" text-anchor="middle">L</text>
+<rect class="panel" x="374.5" y="320.9" width="34.0" height="89.1" fill="var(--blue,#0969da)" opacity="0.75"/>
+<rect class="panel" x="422.5" y="346.9" width="34.0" height="63.1" fill="var(--red,#cf222e)" opacity="0.75"/>
+<text class="sm" x="391.5" y="314.9" text-anchor="middle" fill="var(--blue,#0969da)">1.00</text>
+<text class="sm" x="439.5" y="340.9" text-anchor="middle" fill="var(--red,#cf222e)">0.71</text>
+<text class="lb" x="415.5" y="426.0" text-anchor="middle">M</text>
+<rect class="panel" x="509.5" y="320.9" width="34.0" height="89.1" fill="var(--blue,#0969da)" opacity="0.75"/>
+<rect class="panel" x="557.5" y="346.9" width="34.0" height="63.1" fill="var(--red,#cf222e)" opacity="0.75"/>
+<text class="sm" x="526.5" y="314.9" text-anchor="middle" fill="var(--blue,#0969da)">1.00</text>
+<text class="sm" x="574.5" y="340.9" text-anchor="middle" fill="var(--red,#cf222e)">0.71</text>
+<text class="lb" x="550.5" y="426.0" text-anchor="middle">H</text>
+<text class="sm" x="348.0" y="442.0" text-anchor="middle">监听频段（DatabaseSonarData.sonarFrequencies）</text>
+<rect class="panel" x="228.0" y="454.0" width="12.0" height="12.0" fill="var(--blue,#0969da)" opacity="0.75"/>
+<text class="sm" x="246.0" y="464.0">被动探测距离倍率</text>
+<rect class="panel" x="378.0" y="454.0" width="12.0" height="12.0" fill="var(--red,#cf222e)" opacity="0.75"/>
+<text class="sm" x="396.0" y="464.0">主动探测距离倍率</text>
+<text class="sub" x="618.0" y="498.0" text-anchor="end">被动 +6dB→10^(6/20)=2.00；主动 −6dB 双程→10^(−6/40)=0.71</text>
+<text class="sub" x="618.0" y="520.0" text-anchor="end">A3 精度 +4dB 使 TMA 浮现更快（不计距离）；B 同步读数；L13 开启时 A1/A2 自动中和</text>
+</svg>
