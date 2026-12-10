@@ -1,0 +1,42 @@
+<svg width="100%" viewBox="0 0 680 300" role="img" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+<title>Thermocline refraction: surface duct / shadow zone / convergence zone</title>
+<desc>A source in the mixed layer sends some rays through the surface duct at low long-range loss, while others refract down at the thermocline to form a shadow zone; near the deep sound-channel axis rays bend back and form a distant convergence zone.</desc>
+<defs>
+<style>
+:root{--fg:#1f2328;--mut:#57606a;--grid:#d0d7de;--blue:#0969da;--red:#cf222e;--amber:#9a6700;--green:#1a7f37}
+@media(prefers-color-scheme:dark){:root{--fg:#e6edf3;--mut:#9198a1;--grid:#3d444d;--blue:#4493f8;--red:#f85149;--amber:#d29922;--green:#3fb950}}
+.box{fill:none;stroke:var(--grid,#d0d7de);stroke-width:1}
+.ttl{font-size:14px;font-weight:600;fill:var(--fg,#1f2328)}
+.lb{font-size:11px;fill:var(--mut,#57606a)}
+.sm{font-size:10px;fill:var(--mut,#57606a)}
+.val{font-size:11px;font-weight:600;fill:var(--fg,#1f2328)}
+</style>
+</defs>
+
+<text class="ttl" x="40" y="26">Thermocline refraction: surface duct / shadow zone / convergence zone</text>
+
+<rect x="40" y="42" width="600" height="22" fill="var(--blue,#0969da)" opacity="0.10"/>
+<text class="sm" x="52" y="57" fill="var(--blue,#0969da)">Sea surface</text>
+<rect x="40" y="64" width="600" height="24" fill="var(--green,#1a7f37)" opacity="0.10"/>
+<text class="sm" x="52" y="80" fill="var(--green,#1a7f37)">Mixed layer (surface duct)</text>
+<rect x="40" y="88" width="600" height="30" fill="var(--amber,#9a6700)" opacity="0.10"/>
+<text class="sm" x="52" y="107" fill="var(--amber,#9a6700)">Thermocline (sharp sound-speed gradient → rays bend down)</text>
+<rect x="40" y="118" width="600" height="88" fill="var(--grid,#d0d7de)" opacity="0.08"/>
+<text class="sm" x="52" y="136">Deep water (rays refracted back near the sound-channel axis)</text>
+
+<rect x="150" y="68" width="14" height="10" rx="2" fill="var(--fg,#1f2328)"/>
+<text class="sm" x="157" y="62" text-anchor="middle">Source</text>
+<path d="M157 78 C230 82 330 84 430 92" fill="none" stroke="var(--green,#1a7f37)" stroke-width="2"/>
+<path d="M157 78 C205 105 270 135 340 158 C410 180 490 162 560 126" fill="none" stroke="var(--blue,#0969da)" stroke-width="2"/>
+<path d="M340 158 C390 138 440 112 480 84" fill="none" stroke="var(--blue,#0969da)" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+<circle cx="560" cy="126" r="7" fill="none" stroke="var(--red,#cf222e)" stroke-width="2"/>
+<text class="val" x="560" y="116" text-anchor="middle" fill="var(--red,#cf222e)">Convergence zone</text>
+<text class="sm" x="355" y="150" fill="var(--amber,#9a6700)">Shadow zone (weak signal)</text>
+<text class="sm" x="245" y="76" fill="var(--green,#1a7f37)">Surface duct: low loss at long range</text>
+
+<rect x="40" y="222" width="600" height="60" rx="6" fill="var(--grid,#d0d7de)" opacity="0.08"/>
+<text class="sm" x="55" y="242" textLength="599" lengthAdjust="spacingAndGlyphs">This mod reuses the game layer test and convergence-zone gain: same layer gives duct gain, cross layer is penalised by depression angle, and falling inside a CZ window adds focusing gain.</text>
+<text class="sm" x="55" y="260" textLength="599" lengthAdjust="spacingAndGlyphs">L10-C turns the cross-layer hard jump into a linear ramp and the convergence-zone steps into a Gaussian main lobe; when CZstr=0 the gain is skipped automatically.</text>
+<text class="sm" x="55" y="276">CZ is generated from terrain and a random seed; it is not present in every mission.</text>
+</svg>
