@@ -1,0 +1,91 @@
+<svg width="100%" viewBox="0 0 680 500" role="img" xmlns="http://www.w3.org/2000/svg" font-family="Microsoft YaHei, 'PingFang SC', 'Hiragino Sans GB', sans-serif">
+<title>L13 频段↔Hz 标定与距离相关传播原理图</title>
+<desc>频段标签经 L13-A 标定表得到有效吸收系数，下沉到四个独立 TL 使用点（蓝=玩家、绿=敌舰、实=被动、虚=主动）；L13-D 的 Wenz 噪声偏移进入 L12 既有信噪比锚点；L13 开启时中和 L12-A1/A2 的固定 ±6 dB。颜色编码：蓝=玩家链，绿=敌舰链。</desc>
+<defs>
+<style>
+:root{--fg:#1f2328;--mut:#57606a;--grid:#d0d7de;--blue:#0969da;--red:#cf222e;--green:#1a7f37;--gray:#8c959f}
+@media(prefers-color-scheme:dark){:root{--fg:#e6edf3;--mut:#9198a1;--grid:#3d444d;--blue:#4493f8;--red:#f85149;--green:#3fb950;--gray:#6e7681}}
+.box{fill:none;stroke:var(--grid,#d0d7de);stroke-width:1}
+.blue{fill:var(--blue,#0969da);fill-opacity:0.12;stroke:var(--blue,#0969da);stroke-width:1.2}
+.green{fill:var(--green,#1a7f37);fill-opacity:0.12;stroke:var(--green,#1a7f37);stroke-width:1.2}
+.ttl{font-size:13px;font-weight:600;fill:var(--fg,#1f2328)}
+.val{font-size:12px;font-weight:600;fill:var(--fg,#1f2328)}
+.lb{font-size:11px;fill:var(--mut,#57606a)}
+.sm{font-size:10px;fill:var(--mut,#57606a)}
+.flow{stroke:var(--mut,#57606a);stroke-width:1.3;fill:none}
+</style>
+<marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0 0 L7 3 L0 6 Z" fill="var(--mut,#57606a)"/>
+</marker>
+</defs>
+
+<text class="ttl" x="40" y="24">L13：频段 → Hz 标定 → 距离相关传播（蓝=玩家链　绿=敌舰链）</text>
+<rect class="box" x="40" y="34" width="600" height="44" rx="6"/>
+<text class="val" x="55" y="53">[L13 Band Hz] 标定表</text>
+<text class="sm" x="55" y="68">代表频率 · Thorp α · Scale 0.2</text>
+<rect class="blue" x="270" y="43" width="50" height="26" rx="5"/>
+<text class="val" x="295" y="60" text-anchor="middle">VL</text>
+<rect class="blue" x="330" y="43" width="50" height="26" rx="5"/>
+<text class="val" x="355" y="60" text-anchor="middle">L</text>
+<rect class="blue" x="390" y="43" width="50" height="26" rx="5"/>
+<text class="val" x="415" y="60" text-anchor="middle">M</text>
+<rect class="blue" x="450" y="43" width="50" height="26" rx="5"/>
+<text class="val" x="475" y="60" text-anchor="middle">H</text>
+
+<path class="flow" d="M150 78 V100" marker-end="url(#arrow)"/>
+<rect class="box" x="40" y="102" width="230" height="62" rx="6"/>
+<text class="val" x="55" y="123">L13-A 数据表</text>
+<text class="lb" x="55" y="141">α_eff = 0.8 + Scale×(α−0.8)</text>
+<text class="sm" x="55" y="157">clamp ≥ 0 · 纯配置零 IL</text>
+<path class="flow" d="M270 133 H296" marker-end="url(#arrow)"/>
+<rect class="blue" x="298" y="112" width="168" height="42" rx="6"/>
+<text class="val" x="382" y="130" text-anchor="middle">距离相关 TL</text>
+<text class="lb" x="382" y="147" text-anchor="middle">非固定 dB 偏移</text>
+<path class="flow" d="M466 133 H486" marker-end="url(#arrow)"/>
+<rect class="box" x="488" y="112" width="152" height="42" rx="6"/>
+<text class="val" x="564" y="130" text-anchor="middle">L13-B / C</text>
+<text class="lb" x="564" y="147" text-anchor="middle">被动 / 主动修正</text>
+<text class="sm" x="298" y="176">不改 attenuationFactor 全局字段，只替换四个 TL 使用点</text>
+
+<path class="flow" d="M355 78 V190 H665 V202 H150 V204" marker-end="url(#arrow)"/>
+<rect class="box" x="40" y="206" width="230" height="118" rx="6"/>
+<text class="val" x="55" y="227">四个 TL 使用点</text>
+<text class="lb" x="55" y="246">CheckSingleSonar × 2</text>
+<text class="lb" x="55" y="264">SonarCheck × 2</text>
+<text class="sm" x="55" y="288">按真实监听者</text>
+<text class="sm" x="55" y="306">与模式选频段</text>
+<path class="flow" d="M270 226 H296" marker-end="url(#arrow)"/>
+<path class="flow" d="M270 251 H296" marker-end="url(#arrow)"/>
+<path class="flow" d="M270 276 H296" marker-end="url(#arrow)"/>
+<path class="flow" d="M270 301 H296" marker-end="url(#arrow)"/>
+<rect class="blue" x="298" y="216" width="180" height="22" rx="4"/>
+<text class="sm" x="388" y="231" text-anchor="middle" fill="var(--blue,#0969da)">玩家被动 · pt</text>
+<rect class="blue" x="298" y="242" width="180" height="22" rx="4"/>
+<text class="sm" x="388" y="257" text-anchor="middle" fill="var(--blue,#0969da)">玩家主动 · pa</text>
+<rect class="green" x="298" y="268" width="180" height="22" rx="4"/>
+<text class="sm" x="388" y="283" text-anchor="middle" fill="var(--green,#1a7f37)">敌舰被动 · et</text>
+<rect class="green" x="298" y="294" width="180" height="22" rx="4"/>
+<text class="sm" x="388" y="309" text-anchor="middle" fill="var(--green,#1a7f37)">敌舰主动 · ea</text>
+<path class="flow" d="M478 258 H486" marker-end="url(#arrow)"/>
+<rect class="box" x="488" y="234" width="152" height="50" rx="6"/>
+<text class="val" x="564" y="254" text-anchor="middle">四链独立计算</text>
+<text class="lb" x="564" y="272" text-anchor="middle">ea 不再误记为 pt</text>
+<text class="sm" x="298" y="332">主动方程原生 2·TL，频段惩罚自动翻倍</text>
+
+<path class="flow" d="M640 78 H670 V344 H150 V347" marker-end="url(#arrow)"/>
+<rect class="box" x="40" y="349" width="230" height="62" rx="6"/>
+<text class="val" x="55" y="370">L13-D Wenz ΔNL(f)</text>
+<text class="lb" x="55" y="388">VL +1.2 / H −1.6 dB</text>
+<text class="sm" x="55" y="404">NoiseScale 0.2 · 独立于 TL</text>
+<path class="flow" d="M270 380 H296" marker-end="url(#arrow)"/>
+<rect class="green" x="298" y="360" width="180" height="40" rx="5"/>
+<text class="val" x="388" y="385" text-anchor="middle" fill="var(--green,#1a7f37)">L12 既有 SNR 锚点</text>
+<path class="flow" d="M478 380 H486" marker-end="url(#arrow)"/>
+<rect class="box" x="488" y="356" width="152" height="48" rx="6"/>
+<text class="val" x="564" y="376" text-anchor="middle">被动 SNR − ΔNL</text>
+<text class="lb" x="564" y="393" text-anchor="middle">低频噪声压低 SNR</text>
+<text class="sm" x="298" y="424">L12 关闭时也可单独开启噪声谱</text>
+
+<line x1="40" y1="444" x2="640" y2="444" stroke="var(--grid,#d0d7de)"/>
+<text class="sm" x="40" y="464">L13 开启时 L12-A1 +6 / A2 −6 dB 自动中和；A3 精度与 B 读数保留 · 默认关闭</text>
+</svg>
