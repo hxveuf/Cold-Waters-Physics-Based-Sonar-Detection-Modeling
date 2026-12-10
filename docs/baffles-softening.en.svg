@@ -1,0 +1,44 @@
+<svg width="100%" viewBox="0 0 680 300" role="img" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+<title>Stern baffles: vanilla hard cutoff vs this mod soft gradient</title>
+<desc>Submarine propeller noise creates an acoustic baffle astern; vanilla hard-subtracts 300 dB beyond 150°; this mod ramps linearly from 150° to 180° up to the full penalty, which still applies dead astern.</desc>
+<defs>
+<style>
+:root{--fg:#1f2328;--mut:#57606a;--grid:#d0d7de;--blue:#0969da;--red:#cf222e;--green:#1a7f37}
+@media(prefers-color-scheme:dark){:root{--fg:#e6edf3;--mut:#9198a1;--grid:#3d444d;--blue:#4493f8;--red:#f85149;--green:#3fb950}}
+.box{fill:none;stroke:var(--grid,#d0d7de);stroke-width:1}
+.ttl{font-size:14px;font-weight:600;fill:var(--fg,#1f2328)}
+.lb{font-size:11px;fill:var(--mut,#57606a)}
+.sm{font-size:10px;fill:var(--mut,#57606a)}
+.val{font-size:11px;font-weight:600;fill:var(--fg,#1f2328)}
+</style>
+</defs>
+
+<text class="ttl" x="40" y="26">Stern baffle: propeller noise masks sound from astern</text>
+
+<rect class="box" x="40" y="42" width="320" height="210" rx="6"/>
+<text class="val" x="55" y="62">Top view: horizontal baffle</text>
+<path d="M200 150 L205 138 L245 138 L258 150 L245 162 L205 162 Z" fill="var(--blue,#0969da)" fill-opacity="0.25" stroke="var(--blue,#0969da)" stroke-width="1"/>
+<text class="sm" x="245" y="145" text-anchor="middle" fill="var(--blue,#0969da)">Bow →</text>
+<circle cx="190" cy="150" r="5" fill="var(--mut,#57606a)"/>
+<text class="sm" x="188" y="169" text-anchor="middle">Propeller</text>
+<path d="M200 150 L70 82 L70 218 Z" fill="var(--red,#cf222e)" fill-opacity="0.10" stroke="var(--red,#cf222e)" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="200" y1="150" x2="70" y2="150" stroke="var(--red,#cf222e)" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text class="sm" x="80" y="78">Bearing 150°</text>
+<text class="sm" x="62" y="232">210° (= −150°)</text>
+<text class="sm" x="130" y="145" text-anchor="middle" fill="var(--red,#cf222e)">Dead astern 180°</text>
+
+<rect class="box" x="380" y="42" width="260" height="210" rx="6"/>
+<text class="val" x="395" y="62">Penalty varies with bearing</text>
+<line x1="410" y1="80" x2="410" y2="220" stroke="var(--grid,#d0d7de)" stroke-width="1"/>
+<line x1="410" y1="220" x2="620" y2="220" stroke="var(--grid,#d0d7de)" stroke-width="1"/>
+<text class="sm" x="404" y="84" text-anchor="end">−300</text>
+<text class="sm" x="404" y="224" text-anchor="end">0 dB</text>
+<polyline points="440,84 440,220 590,220" fill="none" stroke="var(--blue,#0969da)" stroke-width="2" stroke-dasharray="5 3"/>
+<polyline points="440,220 590,84" fill="none" stroke="var(--red,#cf222e)" stroke-width="2.5"/>
+<text class="sm" x="450" y="208" fill="var(--blue,#0969da)">Vanilla hard jump</text>
+<text class="sm" x="520" y="150" fill="var(--red,#cf222e)">L9-D linear ramp</text>
+<text class="sm" x="440" y="236" text-anchor="middle">150°</text>
+<text class="sm" x="590" y="236" text-anchor="middle">180°</text>
+
+<text class="sm" x="40" y="274" textLength="614" lengthAdjust="spacingAndGlyphs">Only the player own horizontal baffle is softened; enemy listeners of the player and vertical baffles keep the vanilla hard 300 dB, so the player is not made easier to detect.</text>
+</svg>
