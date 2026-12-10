@@ -1,0 +1,43 @@
+<svg width="100%" viewBox="0 0 680 340" role="img" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+<title>L13 bidirectional detection-hit summary (40 windows)</title>
+<desc>Passive TL: player 3561, enemy 4045; active TL: player 600, enemy 500; noise offsets: player 600, enemy 289. Enemy active hit ea=500 verified for the first time; bar heights measured from the zero axis.</desc>
+<defs>
+<style>
+:root{--fg:#1f2328;--mut:#57606a;--grid:#d0d7de;--blue:#0969da;--teal:#1a7f37}
+@media(prefers-color-scheme:dark){:root{--fg:#e6edf3;--mut:#9198a1;--grid:#3d444d;--blue:#4493f8;--teal:#3fb950}}
+.lg{font-size:12px;fill:var(--mut,#57606a)}
+.tk{font-size:11px;fill:var(--mut,#57606a)}
+.vl{font-size:13px;font-weight:600;fill:var(--fg,#1f2328)}
+.ax{font-size:13px;font-weight:600;fill:var(--fg,#1f2328)}
+</style>
+</defs>
+<rect x="70" y="13" width="12" height="12" fill="var(--blue,#0969da)"/>
+<text class="lg" x="88" y="24">Player listener</text>
+<rect x="230" y="13" width="12" height="12" fill="var(--teal,#1a7f37)"/>
+<text class="lg" x="248" y="24">Enemy listener</text>
+<line x1="70" y1="52" x2="650" y2="52" stroke="var(--grid,#d0d7de)" stroke-width="0.5"/>
+<line x1="70" y1="114.5" x2="650" y2="114.5" stroke="var(--grid,#d0d7de)" stroke-width="0.5"/>
+<line x1="70" y1="177" x2="650" y2="177" stroke="var(--grid,#d0d7de)" stroke-width="0.5"/>
+<line x1="70" y1="239.5" x2="650" y2="239.5" stroke="var(--grid,#d0d7de)" stroke-width="0.5"/>
+<line x1="70" y1="302" x2="650" y2="302" stroke="var(--grid,#d0d7de)" stroke-width="1"/>
+<text class="tk" x="62" y="56" text-anchor="end">5000</text>
+<text class="tk" x="62" y="118.5" text-anchor="end">3750</text>
+<text class="tk" x="62" y="181" text-anchor="end">2500</text>
+<text class="tk" x="62" y="243.5" text-anchor="end">1250</text>
+<text class="tk" x="62" y="306" text-anchor="end">0</text>
+<rect x="112" y="123.95" width="52" height="178.05" fill="var(--blue,#0969da)"/>
+<rect x="172" y="99.75" width="52" height="202.25" fill="var(--teal,#1a7f37)"/>
+<rect x="312" y="272" width="52" height="30" fill="var(--blue,#0969da)"/>
+<rect x="372" y="277" width="52" height="25" fill="var(--teal,#1a7f37)"/>
+<rect x="512" y="272" width="52" height="30" fill="var(--blue,#0969da)"/>
+<rect x="572" y="287.55" width="52" height="14.45" fill="var(--teal,#1a7f37)"/>
+<text class="vl" x="138" y="118" text-anchor="middle">3561</text>
+<text class="vl" x="198" y="94" text-anchor="middle">4045</text>
+<text class="vl" x="338" y="266" text-anchor="middle">600</text>
+<text class="vl" x="398" y="271" text-anchor="middle">500</text>
+<text class="vl" x="538" y="266" text-anchor="middle">600</text>
+<text class="vl" x="598" y="282" text-anchor="middle">289</text>
+<text class="ax" x="168" y="324" text-anchor="middle">Passive TL</text>
+<text class="ax" x="368" y="324" text-anchor="middle">Active TL</text>
+<text class="ax" x="568" y="324" text-anchor="middle">Noise ΔNL</text>
+</svg>
